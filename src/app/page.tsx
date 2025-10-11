@@ -13,12 +13,12 @@ import ThemeToggle from '@/components/ThemeToggle';
 import { Badge } from '@/components/ui/badge';
 import UserGuide from '@/components/UserGuide';
 import { LanguageProvider, useLanguage } from '@/contexts/LanguageContext';
-import { loadData } from '@/lib/dataLoader';
-import type { Symbol as SymbolType, SymbolCategory } from '@/data/symbols';
-import { useFavoritesStore } from '@/store/favoritesStore';
+import type { SymbolCategory, Symbol as SymbolType } from '@/data/symbols';
 import { useHydrationSafe } from '@/hooks/useHydrationSafe';
+import { loadData } from '@/lib/dataLoader';
+import { useFavoritesStore } from '@/store/favoritesStore';
 import { BookOpen, Grid3X3, HelpCircle, Star } from 'lucide-react';
-import { useMemo, useState, useEffect } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 
 function HomePage() {
   const { t, tArray, language } = useLanguage();
@@ -29,7 +29,7 @@ function HomePage() {
   const [symbols, setSymbols] = useState<SymbolType[]>([]);
 
   const { favorites } = useFavoritesStore();
-  
+
   // 初始化 hydration 安全的状态
   useHydrationSafe();
 
@@ -47,7 +47,9 @@ function HomePage() {
         setSymbols(symbols);
       } catch (e) {
         console.warn('Failed to load JSON data source, falling back:', e);
-        const { categories, symbols } = await loadData({ source: 'typescript' });
+        const { categories, symbols } = await loadData({
+          source: 'typescript',
+        });
         setCategories(categories);
         setSymbols(symbols);
       }
@@ -218,6 +220,7 @@ function HomePage() {
             symbols={filteredSymbols}
             selectedSymbols={selectedSymbols}
             onSymbolSelect={handleSymbolSelect}
+            size="compact"
           />
         </section>
 

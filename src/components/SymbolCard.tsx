@@ -19,6 +19,8 @@ interface SymbolCardProps {
   className?: string;
   isSelected?: boolean;
   onSelect?: (symbol: Symbol) => void;
+  /** 控制卡片紧凑程度与描述区/字号 */
+  size?: 'compact' | 'default';
 }
 
 function SymbolCard({
@@ -26,6 +28,7 @@ function SymbolCard({
   className,
   isSelected = false,
   onSelect,
+  size = 'default',
 }: SymbolCardProps) {
   const { t, language, mounted: languageMounted } = useLanguage();
   const { showSuccess, showError } = useToast();
@@ -112,11 +115,17 @@ function SymbolCard({
         />
       </Button>
 
-      <CardContent className="p-3 text-center flex min-h-[240px] flex-col items-center">
+      <CardContent
+        className={cn(
+          'p-3 text-center flex flex-col items-center',
+          size === 'compact' ? 'min-h-[200px]' : 'min-h-[240px]'
+        )}
+      >
         {/* 符号区域（固定高度） */}
         <div
           className={cn(
-            'symbol-display h-12 flex items-center justify-center text-2xl mb-2 font-mono select-none cursor-pointer relative transition-all duration-200 hover:scale-105',
+            'symbol-display flex items-center justify-center mb-2 font-mono select-none cursor-pointer relative transition-all duration-200 hover:scale-105',
+            size === 'compact' ? 'h-10 text-xl' : 'h-12 text-2xl'
           )}
           style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}
           title={t('copy.clickToCopy')}
@@ -137,13 +146,16 @@ function SymbolCard({
               <Tooltip>
                 <TooltipTrigger asChild>
                   <h3
-                    className="font-medium text-sm leading-snug text-foreground/90 mt-1 w-full"
+                    className={cn(
+                      'font-medium leading-snug text-foreground/90 mt-1 w-full',
+                      size === 'compact' ? 'text-xs' : 'text-sm'
+                    )}
                     style={{
                       display: '-webkit-box',
-                      WebkitLineClamp: 4,
+                      WebkitLineClamp: size === 'compact' ? 3 : 4,
                       WebkitBoxOrient: 'vertical',
                       overflow: 'hidden',
-                      minHeight: '88px',
+                      minHeight: size === 'compact' ? '66px' : '88px',
                     }}
                   >
                     {fullDesc}
@@ -157,13 +169,16 @@ function SymbolCard({
           );
         })()}
 
-        {/* Unicode徽标（固定行高） */}
-        <Badge variant="outline" className="text-xs font-mono mt-2">
-          {symbol.unicode}
-        </Badge>
+        {/* 编码与复制区域（置底且有稳定留白） */}
+        <div className="mt-auto w-full space-y-2">
+          {/* Unicode徽标（固定行高） */}
+          <Badge variant="outline" className={cn('font-mono', size === 'compact' ? 'text-[10px]' : 'text-xs')}>
+            {symbol.unicode}
+          </Badge>
 
-        {/* 复制按钮（固定位置，始终在底部） */}
-        <CopyDropdown symbol={symbol} className="mt-auto w-full" />
+          {/* 复制按钮（稳定间距） */}
+          <CopyDropdown symbol={symbol} className={cn('w-full', size === 'compact' ? 'text-xs' : '')} />
+        </div>
       </CardContent>
     </Card>
   );
@@ -174,6 +189,7 @@ interface SymbolGridProps {
   className?: string;
   selectedSymbols?: Symbol[];
   onSymbolSelect?: (symbol: Symbol) => void;
+  size?: 'compact' | 'default';
 }
 
 // 使用React.memo包装组件，避免不必要的重渲染
@@ -184,6 +200,7 @@ export function SymbolGrid({
   className,
   selectedSymbols = [],
   onSymbolSelect,
+  size = 'default',
 }: SymbolGridProps) {
   const { t } = useLanguage();
 
@@ -210,6 +227,7 @@ export function SymbolGrid({
           symbol={symbol}
           isSelected={selectedSymbols.some((s) => s.id === symbol.id)}
           onSelect={onSymbolSelect}
+          size={size}
         />
       ))}
     </div>

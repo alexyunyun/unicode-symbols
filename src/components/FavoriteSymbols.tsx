@@ -77,6 +77,7 @@ function FavoriteSymbols({ className }: FavoriteSymbolsProps) {
               <SymbolCard
                 key={symbol.id}
                 symbol={symbol}
+                size="compact"
               />
             ))}
           </div>

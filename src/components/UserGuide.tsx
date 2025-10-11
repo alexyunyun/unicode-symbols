@@ -93,29 +93,17 @@ export default function UserGuide() {
                 {t('guide.copy.format.desc')}
               </p>
               <div className="space-y-1">
-                <Badge
-                  variant="outline"
-                  className="text-xs"
-                >
-                  Unicode
+                <Badge variant="outline" className="text-xs">
+                  {t('copy.unicode')}
                 </Badge>
-                <Badge
-                  variant="outline"
-                  className="text-xs"
-                >
-                  HTML
+                <Badge variant="outline" className="text-xs">
+                  {t('copy.html')}
                 </Badge>
-                <Badge
-                  variant="outline"
-                  className="text-xs"
-                >
-                  CSS
+                <Badge variant="outline" className="text-xs">
+                  {t('copy.css')}
                 </Badge>
-                <Badge
-                  variant="outline"
-                  className="text-xs"
-                >
-                  LaTeX
+                <Badge variant="outline" className="text-xs">
+                  {t('copy.latex')}
                 </Badge>
               </div>
             </div>
