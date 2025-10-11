@@ -89,43 +89,7 @@
       "name_ja": "太い大きな円",
       "unicode": "U+2B55",
       "category": "miscellaneous"
-    },
-    {
-      "id": "319",
-      "symbol": "♈",
-      "name": "白羊座",
-      "name_en": "Aries",
-      "name_ja": "牡羊座",
-      "unicode": "U+2648",
-      "category": "miscellaneous"
-    },
-    {
-      "id": "320",
-      "symbol": "♉",
-      "name": "金牛座",
-      "name_en": "Taurus",
-      "name_ja": "牡牛座",
-      "unicode": "U+2649",
-      "category": "miscellaneous"
-    },
-    {
-      "id": "321",
-      "symbol": "♊",
-      "name": "双子座",
-      "name_en": "Gemini",
-      "name_ja": "双子座",
-      "unicode": "U+264A",
-      "category": "miscellaneous"
-    },
-    {
-      "id": "322",
-      "symbol": "♋",
-      "name": "巨蟹座",
-      "name_en": "Cancer",
-      "name_ja": "蟹座",
-      "unicode": "U+264B",
-      "category": "miscellaneous"
     }
   ],
-  "count": 13
+  "count": 9
 }

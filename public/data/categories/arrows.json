@@ -298,78 +298,6 @@
       "category": "arrows"
     },
     {
-      "id": "638",
-      "symbol": "⤴️",
-      "name": "右弯箭头向上",
-      "name_en": "Arrow Pointing Rightwards Then Curving Upwards",
-      "name_ja": "右上カーブ矢印",
-      "unicode": "U+2934",
-      "category": "arrows"
-    },
-    {
-      "id": "639",
-      "symbol": "⤵️",
-      "name": "右弯箭头向下",
-      "name_en": "Arrow Pointing Rightwards Then Curving Downwards",
-      "name_ja": "右下カーブ矢印",
-      "unicode": "U+2935",
-      "category": "arrows"
-    },
-    {
-      "id": "640",
-      "symbol": "↩️",
-      "name": "左钩箭头",
-      "name_en": "Leftwards Arrow with Hook",
-      "name_ja": "左フック矢印",
-      "unicode": "U+21A9",
-      "category": "arrows"
-    },
-    {
-      "id": "641",
-      "symbol": "↪️",
-      "name": "右钩箭头",
-      "name_en": "Rightwards Arrow with Hook",
-      "name_ja": "右フック矢印",
-      "unicode": "U+21AA",
-      "category": "arrows"
-    },
-    {
-      "id": "642",
-      "symbol": "↖",
-      "name": "左上箭头",
-      "name_en": "North West Arrow",
-      "name_ja": "左上矢印",
-      "unicode": "U+2196",
-      "category": "arrows"
-    },
-    {
-      "id": "643",
-      "symbol": "↗",
-      "name": "右上箭头",
-      "name_en": "North East Arrow",
-      "name_ja": "右上矢印",
-      "unicode": "U+2197",
-      "category": "arrows"
-    },
-    {
-      "id": "644",
-      "symbol": "↘",
-      "name": "右下箭头",
-      "name_en": "South East Arrow",
-      "name_ja": "右下矢印",
-      "unicode": "U+2198",
-      "category": "arrows"
-    },
-    {
-      "id": "645",
-      "symbol": "↙",
-      "name": "左下箭头",
-      "name_en": "South West Arrow",
-      "name_ja": "左下矢印",
-      "unicode": "U+2199",
-      "category": "arrows"
-    },
-    {
       "id": "646",
       "symbol": "🔄",
       "name": "循环箭头",
@@ -406,5 +334,5 @@
       "category": "arrows"
     }
   ],
-  "count": 44
+  "count": 36
 }

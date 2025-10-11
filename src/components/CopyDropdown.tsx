@@ -230,6 +230,10 @@ export default function CopyDropdown({ symbol, className }: CopyDropdownProps) {
             'hover:bg-accent hover:text-accent-foreground hover:border-primary/50 dark:hover:bg-accent dark:hover:text-accent-foreground',
             className,
           )}
+          onClick={(e) => {
+            // 防止触发父级 Card 的点击（快速复制符号）
+            e.stopPropagation();
+          }}
         >
           <Copy className="w-3 h-3 mr-1 flex-shrink-0" />
           <span className="truncate">{t('copy.symbol')}</span>
@@ -240,6 +244,10 @@ export default function CopyDropdown({ symbol, className }: CopyDropdownProps) {
       <DropdownMenuContent
         className="w-64 bg-background border-border shadow-lg dark:bg-popover dark:border-border"
         align="end"
+        onClick={(e) => {
+          // 阻止下拉内容区域的点击冒泡到卡片
+          e.stopPropagation();
+        }}
       >
         <DropdownMenuLabel className="text-xs font-medium text-muted-foreground px-3 py-2">
           {t('copy.format.title')}
@@ -253,7 +261,10 @@ export default function CopyDropdown({ symbol, className }: CopyDropdownProps) {
         {formats.slice(0, 5).map((format) => (
           <DropdownMenuItem
             key={format.label}
-            onClick={() => handleCopy(format)}
+            onClick={(e) => {
+              e.stopPropagation();
+              handleCopy(format);
+            }}
             className="cursor-pointer text-xs hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground"
           >
             <div className="flex flex-col w-full">
@@ -274,7 +285,10 @@ export default function CopyDropdown({ symbol, className }: CopyDropdownProps) {
         {formats.slice(7, 10).map((format) => (
           <DropdownMenuItem
             key={format.label}
-            onClick={() => handleCopy(format)}
+            onClick={(e) => {
+              e.stopPropagation();
+              handleCopy(format);
+            }}
             className="cursor-pointer text-xs hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground"
           >
             <div className="flex flex-col w-full">
@@ -295,7 +309,10 @@ export default function CopyDropdown({ symbol, className }: CopyDropdownProps) {
         {[formats[5], formats[6], formats[12]].map((format) => (
           <DropdownMenuItem
             key={format.label}
-            onClick={() => handleCopy(format)}
+            onClick={(e) => {
+              e.stopPropagation();
+              handleCopy(format);
+            }}
             className="cursor-pointer text-xs hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground"
           >
             <div className="flex flex-col w-full">
@@ -316,7 +333,10 @@ export default function CopyDropdown({ symbol, className }: CopyDropdownProps) {
         {[formats[10], formats[11]].map((format) => (
           <DropdownMenuItem
             key={format.label}
-            onClick={() => handleCopy(format)}
+            onClick={(e) => {
+              e.stopPropagation();
+              handleCopy(format);
+            }}
             className="cursor-pointer text-xs hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground"
           >
             <div className="flex flex-col w-full">

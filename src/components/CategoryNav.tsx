@@ -3,12 +3,13 @@
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { useLanguage } from '@/contexts/LanguageContext';
-import { categories, SymbolCategory } from '@/data/symbols';
+import type { SymbolCategory } from '@/data/symbols';
 import { cn } from '@/lib/utils';
 
 interface CategoryNavProps {
   activeCategory: string | null;
   onCategoryChange: (categoryId: string | null) => void;
+  categories: SymbolCategory[];
   symbolCounts?: Record<string, number>;
   className?: string;
 }
@@ -16,6 +17,7 @@ interface CategoryNavProps {
 export default function CategoryNav({ 
   activeCategory, 
   onCategoryChange, 
+  categories,
   symbolCounts = {},
   className 
 }: CategoryNavProps) {

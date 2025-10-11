@@ -208,24 +208,6 @@
       "category": "emoticons"
     },
     {
-      "id": "232",
-      "symbol": "😍",
-      "name": "心型眼",
-      "name_en": "Smiling Face with Heart-Eyes",
-      "name_ja": "ハート目",
-      "unicode": "U+1F60D",
-      "category": "emoticons"
-    },
-    {
-      "id": "233",
-      "symbol": "😎",
-      "name": "太阳镜",
-      "name_en": "Smiling Face with Sunglasses",
-      "name_ja": "サングラス",
-      "unicode": "U+1F60E",
-      "category": "emoticons"
-    },
-    {
       "id": "234",
       "symbol": "😏",
       "name": "坏笑",
@@ -250,15 +232,6 @@
       "name_en": "Face with Cold Sweat",
       "name_ja": "冷や汗",
       "unicode": "U+1F613",
-      "category": "emoticons"
-    },
-    {
-      "id": "237",
-      "symbol": "😔",
-      "name": "沉思",
-      "name_en": "Pensive Face",
-      "name_ja": "沈思",
-      "unicode": "U+1F614",
       "category": "emoticons"
     },
     {
@@ -340,24 +313,6 @@
       "name_en": "Pouting Face",
       "name_ja": "ふくれっ面",
       "unicode": "U+1F621",
-      "category": "emoticons"
-    },
-    {
-      "id": "247",
-      "symbol": "😢",
-      "name": "哭泣",
-      "name_en": "Crying Face",
-      "name_ja": "泣き",
-      "unicode": "U+1F622",
-      "category": "emoticons"
-    },
-    {
-      "id": "248",
-      "symbol": "😣",
-      "name": "坚持",
-      "name_en": "Persevering Face",
-      "name_ja": "がまん",
-      "unicode": "U+1F623",
       "category": "emoticons"
     },
     {
@@ -577,24 +532,6 @@
       "category": "emoticons"
     },
     {
-      "id": "273",
-      "symbol": "👌",
-      "name": "好的",
-      "name_en": "OK Hand Sign",
-      "name_ja": "OK",
-      "unicode": "U+1F44C",
-      "category": "emoticons"
-    },
-    {
-      "id": "274",
-      "symbol": "👏",
-      "name": "鼓掌",
-      "name_en": "Clapping Hands Sign",
-      "name_ja": "拍手",
-      "unicode": "U+1F44F",
-      "category": "emoticons"
-    },
-    {
       "id": "275",
       "symbol": "👐",
       "name": "开放手",
@@ -646,15 +583,6 @@
       "name_en": "Person with Folded Hands",
       "name_ja": "両手上げ",
       "unicode": "U+1F64C",
-      "category": "emoticons"
-    },
-    {
-      "id": "281",
-      "symbol": "🙏",
-      "name": "祈祷",
-      "name_en": "Person with Folded Hands",
-      "name_ja": "祈る",
-      "unicode": "U+1F64F",
       "category": "emoticons"
     },
     {
@@ -721,30 +649,12 @@
       "category": "emoticons"
     },
     {
-      "id": "289",
-      "symbol": "💔",
-      "name": "破碎的心",
-      "name_en": "Broken Heart",
-      "name_ja": "割れた心",
-      "unicode": "U+1F494",
-      "category": "emoticons"
-    },
-    {
       "id": "290",
       "symbol": "💕",
       "name": "两颗心",
       "name_en": "Two Hearts",
       "name_ja": "二つの心",
       "unicode": "U+1F495",
-      "category": "emoticons"
-    },
-    {
-      "id": "291",
-      "symbol": "💖",
-      "name": "闪亮的心",
-      "name_en": "Sparkling Heart",
-      "name_ja": "キラキラ心",
-      "unicode": "U+1F496",
       "category": "emoticons"
     },
     {
@@ -829,5 +739,5 @@
       "category": "emoticons"
     }
   ],
-  "count": 91
+  "count": 81
 }

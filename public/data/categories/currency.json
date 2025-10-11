@@ -100,15 +100,6 @@
       "category": "currency"
     },
     {
-      "id": "125",
-      "symbol": "₹",
-      "name": "印度卢比",
-      "name_en": "Indian Rupee",
-      "name_ja": "インドルピー",
-      "unicode": "U+20B9",
-      "category": "currency"
-    },
-    {
       "id": "338",
       "symbol": "₡",
       "name": "哥斯达黎加科朗",
@@ -133,15 +124,6 @@
       "name_en": "Rupee (old)",
       "name_ja": "ルピー（旧）",
       "unicode": "U+20A8",
-      "category": "currency"
-    },
-    {
-      "id": "341",
-      "symbol": "₩",
-      "name": "韩元",
-      "name_en": "Won",
-      "name_ja": "ウォン",
-      "unicode": "U+20A9",
       "category": "currency"
     },
     {
@@ -178,15 +160,6 @@
       "name_en": "Manat",
       "name_ja": "マナト",
       "unicode": "U+20BC",
-      "category": "currency"
-    },
-    {
-      "id": "346",
-      "symbol": "₽",
-      "name": "俄罗斯卢布",
-      "name_en": "Russian Ruble",
-      "name_ja": "ロシアルーブル",
-      "unicode": "U+20BD",
       "category": "currency"
     },
     {
@@ -235,5 +208,5 @@
       "category": "currency"
     }
   ],
-  "count": 25
+  "count": 22
 }

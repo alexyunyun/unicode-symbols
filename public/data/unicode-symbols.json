@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2025-09-21T02:51:47.335Z",
+  "lastUpdated": "2025-10-11T05:42:43.731Z",
   "categories": [
     {
       "id": "mathematical",
@@ -653,30 +653,12 @@
       "category": "punctuation"
     },
     {
-      "id": "51",
-      "symbol": "'",
-      "name": "右单引号",
-      "name_en": "Right Single Quotation Mark",
-      "name_ja": "右シングル引用符",
-      "unicode": "U+2019",
-      "category": "punctuation"
-    },
-    {
       "id": "52",
       "symbol": "\"",
       "name": "左双引号",
       "name_en": "Left Double Quotation Mark",
       "name_ja": "左ダブル引用符",
       "unicode": "U+201C",
-      "category": "punctuation"
-    },
-    {
-      "id": "53",
-      "symbol": "\"",
-      "name": "右双引号",
-      "name_en": "Right Double Quotation Mark",
-      "name_ja": "右ダブル引用符",
-      "unicode": "U+201D",
       "category": "punctuation"
     },
     {
@@ -1319,15 +1301,6 @@
       "category": "currency"
     },
     {
-      "id": "125",
-      "symbol": "₹",
-      "name": "印度卢比",
-      "name_en": "Indian Rupee",
-      "name_ja": "インドルピー",
-      "unicode": "U+20B9",
-      "category": "currency"
-    },
-    {
       "id": "338",
       "symbol": "₡",
       "name": "哥斯达黎加科朗",
@@ -1352,15 +1325,6 @@
       "name_en": "Rupee (old)",
       "name_ja": "ルピー（旧）",
       "unicode": "U+20A8",
-      "category": "currency"
-    },
-    {
-      "id": "341",
-      "symbol": "₩",
-      "name": "韩元",
-      "name_en": "Won",
-      "name_ja": "ウォン",
-      "unicode": "U+20A9",
       "category": "currency"
     },
     {
@@ -1397,15 +1361,6 @@
       "name_en": "Manat",
       "name_ja": "マナト",
       "unicode": "U+20BC",
-      "category": "currency"
-    },
-    {
-      "id": "346",
-      "symbol": "₽",
-      "name": "俄罗斯卢布",
-      "name_en": "Russian Ruble",
-      "name_ja": "ロシアルーブル",
-      "unicode": "U+20BD",
       "category": "currency"
     },
     {
@@ -2093,96 +2048,6 @@
       "category": "mathematical"
     },
     {
-      "id": "185",
-      "symbol": "±",
-      "name": "正负号",
-      "name_en": "Plus-minus sign",
-      "name_ja": "プラスマイナス記号",
-      "unicode": "U+00B1",
-      "category": "mathematical"
-    },
-    {
-      "id": "186",
-      "symbol": "∓",
-      "name": "负正号",
-      "name_en": "Minus-plus sign",
-      "name_ja": "マイナスプラス記号",
-      "unicode": "U+2213",
-      "category": "mathematical"
-    },
-    {
-      "id": "187",
-      "symbol": "√",
-      "name": "根号",
-      "name_en": "Square root",
-      "name_ja": "平方根",
-      "unicode": "U+221A",
-      "category": "mathematical"
-    },
-    {
-      "id": "188",
-      "symbol": "∛",
-      "name": "立方根",
-      "name_en": "Cube root",
-      "name_ja": "立方根",
-      "unicode": "U+221B",
-      "category": "mathematical"
-    },
-    {
-      "id": "189",
-      "symbol": "∜",
-      "name": "四次方根",
-      "name_en": "Fourth root",
-      "name_ja": "四次方根",
-      "unicode": "U+221C",
-      "category": "mathematical"
-    },
-    {
-      "id": "190",
-      "symbol": "∝",
-      "name": "正比于",
-      "name_en": "Proportional to",
-      "name_ja": "比例",
-      "unicode": "U+221D",
-      "category": "mathematical"
-    },
-    {
-      "id": "191",
-      "symbol": "∠",
-      "name": "角度",
-      "name_en": "Angle",
-      "name_ja": "角度",
-      "unicode": "U+2220",
-      "category": "mathematical"
-    },
-    {
-      "id": "192",
-      "symbol": "∥",
-      "name": "平行",
-      "name_en": "Parallel",
-      "name_ja": "平行",
-      "unicode": "U+2225",
-      "category": "mathematical"
-    },
-    {
-      "id": "193",
-      "symbol": "∦",
-      "name": "不平行",
-      "name_en": "Not parallel",
-      "name_ja": "平行でない",
-      "unicode": "U+2226",
-      "category": "mathematical"
-    },
-    {
-      "id": "194",
-      "symbol": "∧",
-      "name": "逻辑与",
-      "name_en": "Logical AND",
-      "name_ja": "論理積",
-      "unicode": "U+2227",
-      "category": "mathematical"
-    },
-    {
       "id": "195",
       "symbol": "∨",
       "name": "逻辑或",
@@ -2327,39 +2192,12 @@
       "category": "mathematical"
     },
     {
-      "id": "211",
-      "symbol": "∞",
-      "name": "无穷大",
-      "name_en": "Infinity",
-      "name_ja": "無限大",
-      "unicode": "U+221E",
-      "category": "mathematical"
-    },
-    {
       "id": "212",
       "symbol": "∏",
       "name": "连乘",
       "name_en": "N-Ary Product",
       "name_ja": "直積",
       "unicode": "U+220F",
-      "category": "mathematical"
-    },
-    {
-      "id": "213",
-      "symbol": "∑",
-      "name": "求和",
-      "name_en": "N-Ary Summation",
-      "name_ja": "総和",
-      "unicode": "U+2211",
-      "category": "mathematical"
-    },
-    {
-      "id": "214",
-      "symbol": "∫",
-      "name": "积分",
-      "name_en": "Integral",
-      "name_ja": "積分",
-      "unicode": "U+222B",
       "category": "mathematical"
     },
     {
@@ -2453,15 +2291,6 @@
       "category": "mathematical"
     },
     {
-      "id": "225",
-      "symbol": "≈",
-      "name": "约等于",
-      "name_en": "Almost Equal To",
-      "name_ja": "ほぼ等しい",
-      "unicode": "U+2248",
-      "category": "mathematical"
-    },
-    {
       "id": "226",
       "symbol": "∼",
       "name": "相似",
@@ -2516,24 +2345,6 @@
       "category": "emoticons"
     },
     {
-      "id": "232",
-      "symbol": "😍",
-      "name": "心型眼",
-      "name_en": "Smiling Face with Heart-Eyes",
-      "name_ja": "ハート目",
-      "unicode": "U+1F60D",
-      "category": "emoticons"
-    },
-    {
-      "id": "233",
-      "symbol": "😎",
-      "name": "太阳镜",
-      "name_en": "Smiling Face with Sunglasses",
-      "name_ja": "サングラス",
-      "unicode": "U+1F60E",
-      "category": "emoticons"
-    },
-    {
       "id": "234",
       "symbol": "😏",
       "name": "坏笑",
@@ -2558,15 +2369,6 @@
       "name_en": "Face with Cold Sweat",
       "name_ja": "冷や汗",
       "unicode": "U+1F613",
-      "category": "emoticons"
-    },
-    {
-      "id": "237",
-      "symbol": "😔",
-      "name": "沉思",
-      "name_en": "Pensive Face",
-      "name_ja": "沈思",
-      "unicode": "U+1F614",
       "category": "emoticons"
     },
     {
@@ -2648,24 +2450,6 @@
       "name_en": "Pouting Face",
       "name_ja": "ふくれっ面",
       "unicode": "U+1F621",
-      "category": "emoticons"
-    },
-    {
-      "id": "247",
-      "symbol": "😢",
-      "name": "哭泣",
-      "name_en": "Crying Face",
-      "name_ja": "泣き",
-      "unicode": "U+1F622",
-      "category": "emoticons"
-    },
-    {
-      "id": "248",
-      "symbol": "😣",
-      "name": "坚持",
-      "name_en": "Persevering Face",
-      "name_ja": "がまん",
-      "unicode": "U+1F623",
       "category": "emoticons"
     },
     {
@@ -2885,24 +2669,6 @@
       "category": "emoticons"
     },
     {
-      "id": "273",
-      "symbol": "👌",
-      "name": "好的",
-      "name_en": "OK Hand Sign",
-      "name_ja": "OK",
-      "unicode": "U+1F44C",
-      "category": "emoticons"
-    },
-    {
-      "id": "274",
-      "symbol": "👏",
-      "name": "鼓掌",
-      "name_en": "Clapping Hands Sign",
-      "name_ja": "拍手",
-      "unicode": "U+1F44F",
-      "category": "emoticons"
-    },
-    {
       "id": "275",
       "symbol": "👐",
       "name": "开放手",
@@ -2954,15 +2720,6 @@
       "name_en": "Person with Folded Hands",
       "name_ja": "両手上げ",
       "unicode": "U+1F64C",
-      "category": "emoticons"
-    },
-    {
-      "id": "281",
-      "symbol": "🙏",
-      "name": "祈祷",
-      "name_en": "Person with Folded Hands",
-      "name_ja": "祈る",
-      "unicode": "U+1F64F",
       "category": "emoticons"
     },
     {
@@ -3029,30 +2786,12 @@
       "category": "emoticons"
     },
     {
-      "id": "289",
-      "symbol": "💔",
-      "name": "破碎的心",
-      "name_en": "Broken Heart",
-      "name_ja": "割れた心",
-      "unicode": "U+1F494",
-      "category": "emoticons"
-    },
-    {
       "id": "290",
       "symbol": "💕",
       "name": "两颗心",
       "name_en": "Two Hearts",
       "name_ja": "二つの心",
       "unicode": "U+1F495",
-      "category": "emoticons"
-    },
-    {
-      "id": "291",
-      "symbol": "💖",
-      "name": "闪亮的心",
-      "name_en": "Sparkling Heart",
-      "name_ja": "キラキラ心",
-      "unicode": "U+1F496",
       "category": "emoticons"
     },
     {
@@ -3135,15 +2874,6 @@
       "name_ja": "ハート装飾",
       "unicode": "U+1F49F",
       "category": "emoticons"
-    },
-    {
-      "id": "301",
-      "symbol": "⚙️",
-      "name": "齿轮",
-      "name_en": "Gear",
-      "name_ja": "歯車",
-      "unicode": "U+2699",
-      "category": "technical"
     },
     {
       "id": "302",
@@ -3297,114 +3027,6 @@
       "name_ja": "地球と経線",
       "unicode": "U+1F310",
       "category": "technical"
-    },
-    {
-      "id": "319",
-      "symbol": "♈",
-      "name": "白羊座",
-      "name_en": "Aries",
-      "name_ja": "牡羊座",
-      "unicode": "U+2648",
-      "category": "miscellaneous"
-    },
-    {
-      "id": "320",
-      "symbol": "♉",
-      "name": "金牛座",
-      "name_en": "Taurus",
-      "name_ja": "牡牛座",
-      "unicode": "U+2649",
-      "category": "miscellaneous"
-    },
-    {
-      "id": "321",
-      "symbol": "♊",
-      "name": "双子座",
-      "name_en": "Gemini",
-      "name_ja": "双子座",
-      "unicode": "U+264A",
-      "category": "miscellaneous"
-    },
-    {
-      "id": "322",
-      "symbol": "♋",
-      "name": "巨蟹座",
-      "name_en": "Cancer",
-      "name_ja": "蟹座",
-      "unicode": "U+264B",
-      "category": "miscellaneous"
-    },
-    {
-      "id": "323",
-      "symbol": "♌",
-      "name": "狮子座",
-      "name_en": "Leo",
-      "name_ja": "獅子座",
-      "unicode": "U+264C",
-      "category": "zodiac"
-    },
-    {
-      "id": "324",
-      "symbol": "♍",
-      "name": "处女座",
-      "name_en": "Virgo",
-      "name_ja": "乙女座",
-      "unicode": "U+264D",
-      "category": "zodiac"
-    },
-    {
-      "id": "325",
-      "symbol": "♎",
-      "name": "天秤座",
-      "name_en": "Libra",
-      "name_ja": "天秤座",
-      "unicode": "U+264E",
-      "category": "zodiac"
-    },
-    {
-      "id": "326",
-      "symbol": "♏",
-      "name": "天蝎座",
-      "name_en": "Scorpio",
-      "name_ja": "蠍座",
-      "unicode": "U+264F",
-      "category": "zodiac"
-    },
-    {
-      "id": "327",
-      "symbol": "♐",
-      "name": "射手座",
-      "name_en": "Sagittarius",
-      "name_ja": "射手座",
-      "unicode": "U+2650",
-      "category": "zodiac"
-    },
-    {
-      "id": "328",
-      "symbol": "♑",
-      "name": "摩羯座",
-      "name_en": "Capricorn",
-      "name_ja": "山羊座",
-      "unicode": "U+2651",
-      "category": "zodiac"
-    },
-    {
-      "id": "329",
-      "symbol": "♒",
-      "name": "水瓶座",
-      "name_en": "Aquarius",
-      "name_ja": "水瓶座",
-      "unicode": "U+2652",
-      "category": "zodiac"
-    },
-    {
-      "id": "330",
-      "symbol": "♓",
-      "name": "双鱼座",
-      "name_en": "Pisces",
-      "name_ja": "魚座",
-      "unicode": "U+2653",
-      "category": "zodiac"
     },
     {
       "id": "331",
@@ -3683,15 +3305,6 @@
       "name_en": "Black Club Suit",
       "name_ja": "クラブ",
       "unicode": "U+2663",
-      "category": "gaming"
-    },
-    {
-      "id": "525",
-      "symbol": "♥",
-      "name": "红桃",
-      "name_en": "Black Heart Suit",
-      "name_ja": "ハート",
-      "unicode": "U+2665",
       "category": "gaming"
     },
     {
@@ -4415,15 +4028,6 @@
       "category": "sports"
     },
     {
-      "id": "606",
-      "symbol": "⚛️",
-      "name": "原子符号",
-      "name_en": "Atom Symbol",
-      "name_ja": "原子記号",
-      "unicode": "U+269B",
-      "category": "science"
-    },
-    {
       "id": "607",
       "symbol": "🔬",
       "name": "显微镜",
@@ -4514,42 +4118,6 @@
       "category": "science"
     },
     {
-      "id": "617",
-      "symbol": "📡",
-      "name": "卫星天线",
-      "name_en": "Satellite Antenna",
-      "name_ja": "衛星アンテナ",
-      "unicode": "U+1F4E1",
-      "category": "science"
-    },
-    {
-      "id": "618",
-      "symbol": "🔋",
-      "name": "电池",
-      "name_en": "Battery",
-      "name_ja": "電池",
-      "unicode": "U+1F50B",
-      "category": "science"
-    },
-    {
-      "id": "619",
-      "symbol": "⚡",
-      "name": "高压电",
-      "name_en": "High Voltage",
-      "name_ja": "高電圧",
-      "unicode": "U+26A1",
-      "category": "science"
-    },
-    {
-      "id": "620",
-      "symbol": "🔌",
-      "name": "电源插头",
-      "name_en": "Electric Plug",
-      "name_ja": "電源プラグ",
-      "unicode": "U+1F50C",
-      "category": "science"
-    },
-    {
       "id": "621",
       "symbol": "💡",
       "name": "灯泡",
@@ -4631,33 +4199,6 @@
       "category": "punctuation"
     },
     {
-      "id": "630",
-      "symbol": "‡",
-      "name": "双剑标",
-      "name_en": "Double Dagger",
-      "name_ja": "ダブルダガー",
-      "unicode": "U+2021",
-      "category": "punctuation"
-    },
-    {
-      "id": "631",
-      "symbol": "§",
-      "name": "章节符号",
-      "name_en": "Section Sign",
-      "name_ja": "節記号",
-      "unicode": "U+00A7",
-      "category": "punctuation"
-    },
-    {
-      "id": "632",
-      "symbol": "¶",
-      "name": "段落符号",
-      "name_en": "Pilcrow Sign",
-      "name_ja": "段落記号",
-      "unicode": "U+00B6",
-      "category": "punctuation"
-    },
-    {
       "id": "633",
       "symbol": "‖",
       "name": "双竖线",
@@ -4701,78 +4242,6 @@
       "name_ja": "感嘆疑問符",
       "unicode": "U+2049",
       "category": "punctuation"
-    },
-    {
-      "id": "638",
-      "symbol": "⤴️",
-      "name": "右弯箭头向上",
-      "name_en": "Arrow Pointing Rightwards Then Curving Upwards",
-      "name_ja": "右上カーブ矢印",
-      "unicode": "U+2934",
-      "category": "arrows"
-    },
-    {
-      "id": "639",
-      "symbol": "⤵️",
-      "name": "右弯箭头向下",
-      "name_en": "Arrow Pointing Rightwards Then Curving Downwards",
-      "name_ja": "右下カーブ矢印",
-      "unicode": "U+2935",
-      "category": "arrows"
-    },
-    {
-      "id": "640",
-      "symbol": "↩️",
-      "name": "左钩箭头",
-      "name_en": "Leftwards Arrow with Hook",
-      "name_ja": "左フック矢印",
-      "unicode": "U+21A9",
-      "category": "arrows"
-    },
-    {
-      "id": "641",
-      "symbol": "↪️",
-      "name": "右钩箭头",
-      "name_en": "Rightwards Arrow with Hook",
-      "name_ja": "右フック矢印",
-      "unicode": "U+21AA",
-      "category": "arrows"
-    },
-    {
-      "id": "642",
-      "symbol": "↖",
-      "name": "左上箭头",
-      "name_en": "North West Arrow",
-      "name_ja": "左上矢印",
-      "unicode": "U+2196",
-      "category": "arrows"
-    },
-    {
-      "id": "643",
-      "symbol": "↗",
-      "name": "右上箭头",
-      "name_en": "North East Arrow",
-      "name_ja": "右上矢印",
-      "unicode": "U+2197",
-      "category": "arrows"
-    },
-    {
-      "id": "644",
-      "symbol": "↘",
-      "name": "右下箭头",
-      "name_en": "South East Arrow",
-      "name_ja": "右下矢印",
-      "unicode": "U+2198",
-      "category": "arrows"
-    },
-    {
-      "id": "645",
-      "symbol": "↙",
-      "name": "左下箭头",
-      "name_en": "South West Arrow",
-      "name_ja": "左下矢印",
-      "unicode": "U+2199",
-      "category": "arrows"
     },
     {
       "id": "646",
@@ -4919,15 +4388,6 @@
       "category": "shapes"
     },
     {
-      "id": "662",
-      "symbol": "⭐",
-      "name": "中等星形",
-      "name_en": "White Medium Star",
-      "name_ja": "中星",
-      "unicode": "U+2B50",
-      "category": "shapes"
-    },
-    {
       "id": "663",
       "symbol": "🌟",
       "name": "发光星",
@@ -4953,6 +4413,114 @@
       "name_ja": "白四角星",
       "unicode": "U+2727",
       "category": "shapes"
+    },
+    {
+      "id": "323",
+      "symbol": "♌",
+      "name": "狮子座",
+      "name_en": "Leo",
+      "name_ja": "獅子座",
+      "unicode": "U+264C",
+      "category": "zodiac"
+    },
+    {
+      "id": "324",
+      "symbol": "♍",
+      "name": "处女座",
+      "name_en": "Virgo",
+      "name_ja": "乙女座",
+      "unicode": "U+264D",
+      "category": "zodiac"
+    },
+    {
+      "id": "325",
+      "symbol": "♎",
+      "name": "天秤座",
+      "name_en": "Libra",
+      "name_ja": "天秤座",
+      "unicode": "U+264E",
+      "category": "zodiac"
+    },
+    {
+      "id": "326",
+      "symbol": "♏",
+      "name": "天蝎座",
+      "name_en": "Scorpio",
+      "name_ja": "蠍座",
+      "unicode": "U+264F",
+      "category": "zodiac"
+    },
+    {
+      "id": "327",
+      "symbol": "♐",
+      "name": "射手座",
+      "name_en": "Sagittarius",
+      "name_ja": "射手座",
+      "unicode": "U+2650",
+      "category": "zodiac"
+    },
+    {
+      "id": "328",
+      "symbol": "♑",
+      "name": "摩羯座",
+      "name_en": "Capricorn",
+      "name_ja": "山羊座",
+      "unicode": "U+2651",
+      "category": "zodiac"
+    },
+    {
+      "id": "329",
+      "symbol": "♒",
+      "name": "水瓶座",
+      "name_en": "Aquarius",
+      "name_ja": "水瓶座",
+      "unicode": "U+2652",
+      "category": "zodiac"
+    },
+    {
+      "id": "330",
+      "symbol": "♓",
+      "name": "双鱼座",
+      "name_en": "Pisces",
+      "name_ja": "魚座",
+      "unicode": "U+2653",
+      "category": "zodiac"
+    },
+    {
+      "id": "666",
+      "symbol": "♈",
+      "name": "白羊座",
+      "name_en": "Aries",
+      "name_ja": "牡羊座",
+      "unicode": "U+2648",
+      "category": "zodiac"
+    },
+    {
+      "id": "667",
+      "symbol": "♉",
+      "name": "金牛座",
+      "name_en": "Taurus",
+      "name_ja": "牡牛座",
+      "unicode": "U+2649",
+      "category": "zodiac"
+    },
+    {
+      "id": "668",
+      "symbol": "♊",
+      "name": "双子座",
+      "name_en": "Gemini",
+      "name_ja": "双子座",
+      "unicode": "U+264A",
+      "category": "zodiac"
+    },
+    {
+      "id": "669",
+      "symbol": "♋",
+      "name": "巨蟹座",
+      "name_en": "Cancer",
+      "name_ja": "蟹座",
+      "unicode": "U+264B",
+      "category": "zodiac"
     }
   ],
   "meta": {

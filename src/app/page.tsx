@@ -13,17 +13,20 @@ import ThemeToggle from '@/components/ThemeToggle';
 import { Badge } from '@/components/ui/badge';
 import UserGuide from '@/components/UserGuide';
 import { LanguageProvider, useLanguage } from '@/contexts/LanguageContext';
-import { categories, symbols } from '@/data/symbols';
+import { loadData } from '@/lib/dataLoader';
+import type { Symbol as SymbolType, SymbolCategory } from '@/data/symbols';
 import { useFavoritesStore } from '@/store/favoritesStore';
 import { useHydrationSafe } from '@/hooks/useHydrationSafe';
 import { BookOpen, Grid3X3, HelpCircle, Star } from 'lucide-react';
-import { useMemo, useState } from 'react';
+import { useMemo, useState, useEffect } from 'react';
 
 function HomePage() {
   const { t, tArray, language } = useLanguage();
   const [searchQuery, setSearchQuery] = useState('');
   const [activeCategory, setActiveCategory] = useState<string | null>(null);
-  const [selectedSymbols, setSelectedSymbols] = useState<typeof symbols>([]);
+  const [selectedSymbols, setSelectedSymbols] = useState<SymbolType[]>([]);
+  const [categories, setCategories] = useState<SymbolCategory[]>([]);
+  const [symbols, setSymbols] = useState<SymbolType[]>([]);
 
   const { favorites } = useFavoritesStore();
   
@@ -32,6 +35,24 @@ function HomePage() {
 
   // 避免未使用变量警告
   void tArray;
+
+  // 加载 JSON 数据源
+  // 客户端加载，首次渲染后获取 public/data/unicode-symbols.json
+  // 并设置到本地状态
+  useEffect(() => {
+    (async () => {
+      try {
+        const { categories, symbols } = await loadData({ source: 'json' });
+        setCategories(categories);
+        setSymbols(symbols);
+      } catch (e) {
+        console.warn('Failed to load JSON data source, falling back:', e);
+        const { categories, symbols } = await loadData({ source: 'typescript' });
+        setCategories(categories);
+        setSymbols(symbols);
+      }
+    })();
+  }, []);
 
   // 过滤符号
   const filteredSymbols = useMemo(() => {
@@ -63,7 +84,7 @@ function HomePage() {
     }
 
     return filtered;
-  }, [activeCategory, searchQuery, language]);
+  }, [activeCategory, searchQuery, language, symbols]);
 
   // 计算每个分类的符号数量
   const symbolCounts = useMemo(() => {
@@ -78,7 +99,7 @@ function HomePage() {
     });
 
     return counts;
-  }, []);
+  }, [categories, symbols]);
 
   // 获取当前分类信息
   const currentCategory = activeCategory
@@ -165,6 +186,7 @@ function HomePage() {
           <CategoryNav
             activeCategory={activeCategory}
             onCategoryChange={setActiveCategory}
+            categories={categories}
             symbolCounts={symbolCounts}
           />
 

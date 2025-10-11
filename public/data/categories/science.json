@@ -10,15 +10,6 @@
   },
   "symbols": [
     {
-      "id": "606",
-      "symbol": "⚛️",
-      "name": "原子符号",
-      "name_en": "Atom Symbol",
-      "name_ja": "原子記号",
-      "unicode": "U+269B",
-      "category": "science"
-    },
-    {
       "id": "607",
       "symbol": "🔬",
       "name": "显微镜",
@@ -109,42 +100,6 @@
       "category": "science"
     },
     {
-      "id": "617",
-      "symbol": "📡",
-      "name": "卫星天线",
-      "name_en": "Satellite Antenna",
-      "name_ja": "衛星アンテナ",
-      "unicode": "U+1F4E1",
-      "category": "science"
-    },
-    {
-      "id": "618",
-      "symbol": "🔋",
-      "name": "电池",
-      "name_en": "Battery",
-      "name_ja": "電池",
-      "unicode": "U+1F50B",
-      "category": "science"
-    },
-    {
-      "id": "619",
-      "symbol": "⚡",
-      "name": "高压电",
-      "name_en": "High Voltage",
-      "name_ja": "高電圧",
-      "unicode": "U+26A1",
-      "category": "science"
-    },
-    {
-      "id": "620",
-      "symbol": "🔌",
-      "name": "电源插头",
-      "name_en": "Electric Plug",
-      "name_ja": "電源プラグ",
-      "unicode": "U+1F50C",
-      "category": "science"
-    },
-    {
       "id": "621",
       "symbol": "💡",
       "name": "灯泡",
@@ -172,5 +127,5 @@
       "category": "science"
     }
   ],
-  "count": 18
+  "count": 13
 }

@@ -40,11 +40,10 @@ export const categories: SymbolCategory[] = [
   { id: 'food', name: '食物生活符号', name_en: 'Food & Lifestyle', name_ja: '食べ物・ライフスタイル', description: '食物和生活用品符号', description_en: 'Food and lifestyle symbols', description_ja: '食べ物とライフスタイル記号' },
   { id: 'sports', name: '运动健康符号', name_en: 'Sports & Health', name_ja: 'スポーツ・健康記号', description: '运动和健康相关符号', description_en: 'Sports and health related symbols', description_ja: 'スポーツと健康関連記号' },
   { id: 'music', name: '音乐艺术符号', name_en: 'Music & Arts', name_ja: '音楽・芸術記号', description: '音乐和艺术符号', description_en: 'Music and arts symbols', description_ja: '音楽と芸術記号' },
-  { id: 'science', name: '科学工程符号', name_en: 'Science & Engineering', name_ja: '科学・工学記号', description: '科学和工程专业符号', description_en: 'Science and engineering professional symbols', description_ja: '科学と工学専門記号' }
+  { id: 'science', name: '科学工程符号', name_en: 'Science & Engineering', name_ja: '科学・工学記号', description: '科学和工程专业符号', description_en: 'Science and engineering professional symbols', description_ja: '科学と工学専門記号' },
 ];
 
 export const symbols: Symbol[] = [
-  // 表情符号
   { id: '1', symbol: '😀', name: '笑脸', name_en: 'Grinning Face', name_ja: 'スマイル', unicode: 'U+1F600', category: 'emoticons' },
   { id: '2', symbol: '😃', name: '开心', name_en: 'Happy', name_ja: 'ハッピー', unicode: 'U+1F603', category: 'emoticons' },
   { id: '3', symbol: '😄', name: '大笑', name_en: 'Big Laugh', name_ja: '大笑い', unicode: 'U+1F604', category: 'emoticons' },
@@ -55,8 +54,6 @@ export const symbols: Symbol[] = [
   { id: '8', symbol: '😎', name: '酷', name_en: 'Cool', name_ja: 'クール', unicode: 'U+1F60E', category: 'emoticons' },
   { id: '9', symbol: '😣', name: '晕眩', name_en: 'Dizzy', name_ja: 'めまい', unicode: 'U+1F634', category: 'emoticons' },
   { id: '10', symbol: '😢', name: '哭泣', name_en: 'Crying', name_ja: '泣く', unicode: 'U+1F622', category: 'emoticons' },
-  
-  // 手势符号
   { id: '11', symbol: '👍', name: '点赞', name_en: 'Thumbs Up', name_ja: 'いいね', unicode: 'U+1F44D', category: 'emoticons' },
   { id: '12', symbol: '👎', name: '点踩', name_en: 'Thumbs Down', name_ja: 'よくない', unicode: 'U+1F44E', category: 'emoticons' },
   { id: '13', symbol: '👌', name: '好的', name_en: 'OK', name_ja: 'OK', unicode: 'U+1F44F', category: 'emoticons' },
@@ -67,8 +64,6 @@ export const symbols: Symbol[] = [
   { id: '18', symbol: '🔥', name: '火', name_en: 'Fire', name_ja: '火', unicode: 'U+1F525', category: 'emoticons' },
   { id: '19', symbol: '⭐', name: '星星', name_en: 'Star', name_ja: '星', unicode: 'U+2B50', category: 'emoticons' },
   { id: '20', symbol: '🎉', name: '庆祝', name_en: 'Party Popper', name_ja: 'お祝い', unicode: 'U+1F389', category: 'emoticons' },
-  
-  // 数学符号
   { id: '21', symbol: '+', name: '加号', name_en: 'Plus Sign', name_ja: 'プラス記号', unicode: 'U+002B', category: 'mathematical' },
   { id: '22', symbol: '−', name: '减号', name_en: 'Minus Sign', name_ja: 'マイナス記号', unicode: 'U+2212', category: 'mathematical' },
   { id: '23', symbol: '×', name: '乘号', name_en: 'Multiplication Sign', name_ja: '乗算記号', unicode: 'U+00D7', category: 'mathematical' },
@@ -79,16 +74,12 @@ export const symbols: Symbol[] = [
   { id: '28', symbol: '∞', name: '无穷大', name_en: 'Infinity', name_ja: '無限大', unicode: 'U+221E', category: 'mathematical' },
   { id: '29', symbol: '∑', name: '求和', name_en: 'Summation', name_ja: '総和', unicode: 'U+2211', category: 'mathematical' },
   { id: '30', symbol: '∫', name: '积分', name_en: 'Integral', name_ja: '積分', unicode: 'U+222B', category: 'mathematical' },
-  
-  // 货币符号
   { id: '31', symbol: '$', name: '美元', name_en: 'Dollar', name_ja: 'ドル', unicode: 'U+0024', category: 'currency' },
   { id: '32', symbol: '€', name: '欧元', name_en: 'Euro', name_ja: 'ユーロ', unicode: 'U+20AC', category: 'currency' },
   { id: '33', symbol: '¥', name: '人民币/日元', name_en: 'Yuan/Yen', name_ja: '人民元/円', unicode: 'U+00A5', category: 'currency' },
   { id: '34', symbol: '£', name: '英镑', name_en: 'Pound', name_ja: 'ポンド', unicode: 'U+00A3', category: 'currency' },
   { id: '35', symbol: '₹', name: '印度卢比', name_en: 'Indian Rupee', name_ja: 'インドルピー', unicode: 'U+20B9', category: 'currency' },
   { id: '36', symbol: '₽', name: '俄罗斯卢布', name_en: 'Russian Ruble', name_ja: 'ロシアルーブル', unicode: 'U+20BD', category: 'currency' },
-  
-  // 箭头符号
   { id: '37', symbol: '←', name: '左箭头', name_en: 'Left Arrow', name_ja: '左矢印', unicode: 'U+2190', category: 'arrows' },
   { id: '38', symbol: '→', name: '右箭头', name_en: 'Right Arrow', name_ja: '右矢印', unicode: 'U+2192', category: 'arrows' },
   { id: '39', symbol: '↑', name: '上箭头', name_en: 'Up Arrow', name_ja: '上矢印', unicode: 'U+2191', category: 'arrows' },
@@ -99,17 +90,13 @@ export const symbols: Symbol[] = [
   { id: '44', symbol: '⇒', name: '双线右箭头', name_en: 'Rightwards Double Arrow', name_ja: '右二重矢印', unicode: 'U+21D2', category: 'arrows' },
   { id: '45', symbol: '⇑', name: '双线上箭头', name_en: 'Upwards Double Arrow', name_ja: '上二重矢印', unicode: 'U+21D1', category: 'arrows' },
   { id: '46', symbol: '⇓', name: '双线下箭头', name_en: 'Downwards Double Arrow', name_ja: '下二重矢印', unicode: 'U+21D3', category: 'arrows' },
-  
-  // 标点符号
   { id: '47', symbol: '…', name: '省略号', name_en: 'Ellipsis', name_ja: '省略記号', unicode: 'U+2026', category: 'punctuation' },
   { id: '48', symbol: '–', name: '短破折号', name_en: 'En Dash', name_ja: '半角ダッシュ', unicode: 'U+2013', category: 'punctuation' },
   { id: '49', symbol: '—', name: '长破折号', name_en: 'Em Dash', name_ja: '全角ダッシュ', unicode: 'U+2014', category: 'punctuation' },
-  { id: '50', symbol: "'", name: '左单引号', name_en: 'Left Single Quotation Mark', name_ja: '左シングル引用符', unicode: 'U+2018', category: 'punctuation' },
-  { id: '51', symbol: "'", name: '右单引号', name_en: 'Right Single Quotation Mark', name_ja: '右シングル引用符', unicode: 'U+2019', category: 'punctuation' },
+  { id: '50', symbol: '‘', name: '左单引号', name_en: 'Left Single Quotation Mark', name_ja: '左シングル引用符', unicode: 'U+2018', category: 'punctuation' },
+  { id: '51', symbol: '’', name: '右单引号', name_en: 'Right Single Quotation Mark', name_ja: '右シングル引用符', unicode: 'U+2019', category: 'punctuation' },
   { id: '52', symbol: '"', name: '左双引号', name_en: 'Left Double Quotation Mark', name_ja: '左ダブル引用符', unicode: 'U+201C', category: 'punctuation' },
   { id: '53', symbol: '"', name: '右双引号', name_en: 'Right Double Quotation Mark', name_ja: '右ダブル引用符', unicode: 'U+201D', category: 'punctuation' },
-  
-  // 几何图形
   { id: '54', symbol: '○', name: '圆圈', name_en: 'Circle', name_ja: '円', unicode: 'U+25CB', category: 'shapes' },
   { id: '55', symbol: '●', name: '实心圆', name_en: 'Black Circle', name_ja: '黒丸', unicode: 'U+25CF', category: 'shapes' },
   { id: '56', symbol: '□', name: '方框', name_en: 'Square', name_ja: '四角', unicode: 'U+25A1', category: 'shapes' },
@@ -118,8 +105,6 @@ export const symbols: Symbol[] = [
   { id: '59', symbol: '▲', name: '实心三角形', name_en: 'Black Triangle', name_ja: '黒三角', unicode: 'U+25B2', category: 'shapes' },
   { id: '60', symbol: '◇', name: '菱形', name_en: 'Diamond', name_ja: '菱形', unicode: 'U+25C7', category: 'shapes' },
   { id: '61', symbol: '◆', name: '实心菱形', name_en: 'Black Diamond', name_ja: '黒菱形', unicode: 'U+25C6', category: 'shapes' },
-  
-  // 技术符号
   { id: '62', symbol: '©', name: '版权', name_en: 'Copyright', name_ja: '著作権', unicode: 'U+00A9', category: 'technical' },
   { id: '63', symbol: '®', name: '注册商标', name_en: 'Registered', name_ja: '登録商標', unicode: 'U+00AE', category: 'technical' },
   { id: '64', symbol: '™', name: '商标', name_en: 'Trademark', name_ja: '商標', unicode: 'U+2122', category: 'technical' },
@@ -127,8 +112,6 @@ export const symbols: Symbol[] = [
   { id: '66', symbol: '⚙️', name: '齿轮', name_en: 'Gear', name_ja: '歯車', unicode: 'U+2699', category: 'technical' },
   { id: '67', symbol: '🔧', name: '扳手', name_en: 'Wrench', name_ja: 'レンチ', unicode: 'U+1F527', category: 'technical' },
   { id: '68', symbol: '🔨', name: '锤子', name_en: 'Hammer', name_ja: 'ハンマー', unicode: 'U+1F528', category: 'technical' },
-  
-  // 天气符号
   { id: '69', symbol: '☀️', name: '太阳', name_en: 'Sun', name_ja: '太陽', unicode: 'U+2600', category: 'weather' },
   { id: '70', symbol: '☁️', name: '云', name_en: 'Cloud', name_ja: '雲', unicode: 'U+2601', category: 'weather' },
   { id: '71', symbol: '⛅', name: '多云', name_en: 'Sun Behind Cloud', name_ja: '雲の後の太陽', unicode: 'U+26C5', category: 'weather' },
@@ -136,16 +119,12 @@ export const symbols: Symbol[] = [
   { id: '73', symbol: '⛈️', name: '雷暴', name_en: 'Thunderstorm', name_ja: '雷雨', unicode: 'U+26C8', category: 'weather' },
   { id: '74', symbol: '❄️', name: '雪花', name_en: 'Snowflake', name_ja: '雪片', unicode: 'U+2744', category: 'weather' },
   { id: '75', symbol: '🌪️', name: '龙卷风', name_en: 'Tornado', name_ja: '竜巻', unicode: 'U+1F32A', category: 'weather' },
-  
-  // 办公符号
   { id: '76', symbol: '📝', name: '备忘录', name_en: 'Memo', name_ja: 'メモ', unicode: 'U+1F4DD', category: 'office' },
   { id: '77', symbol: '📊', name: '条形图', name_en: 'Bar Chart', name_ja: '棒グラフ', unicode: 'U+1F4CA', category: 'office' },
   { id: '78', symbol: '📈', name: '上升趋势图', name_en: 'Chart Increasing', name_ja: '上昇チャート', unicode: 'U+1F4C8', category: 'office' },
   { id: '79', symbol: '📉', name: '下降趋势图', name_en: 'Chart Decreasing', name_ja: '下降チャート', unicode: 'U+1F4C9', category: 'office' },
   { id: '80', symbol: '💼', name: '公文包', name_en: 'Briefcase', name_ja: 'ブリーフケース', unicode: 'U+1F4BC', category: 'office' },
   { id: '81', symbol: '🗂️', name: '文件夹分隔器', name_en: 'Card Index Dividers', name_ja: 'カードインデックス仕切り', unicode: 'U+1F5C2', category: 'office' },
-  
-  // 其他符号
   { id: '82', symbol: '⚠️', name: '警告', name_en: 'Warning', name_ja: '警告', unicode: 'U+26A0', category: 'miscellaneous' },
   { id: '83', symbol: '✅', name: '勾选', name_en: 'Check Mark', name_ja: 'チェックマーク', unicode: 'U+2705', category: 'miscellaneous' },
   { id: '84', symbol: '❌', name: '叉号', name_en: 'Cross Mark', name_ja: 'バツ印', unicode: 'U+274C', category: 'miscellaneous' },
@@ -155,8 +134,6 @@ export const symbols: Symbol[] = [
   { id: '88', symbol: '🟡', name: '黄色圆圈', name_en: 'Yellow Circle', name_ja: '黄色の円', unicode: 'U+1F7E1', category: 'miscellaneous' },
   { id: '89', symbol: '🟣', name: '紫色圆圈', name_en: 'Purple Circle', name_ja: '紫の円', unicode: 'U+1F7E3', category: 'miscellaneous' },
   { id: '90', symbol: '⭕', name: '空心红圆圈', name_en: 'Heavy Large Circle', name_ja: '太い大きな円', unicode: 'U+2B55', category: 'miscellaneous' },
-  
-  // 复选框和方框
   { id: '91', symbol: '☐', name: '空复选框', name_en: 'Ballot Box', name_ja: '投票箱', unicode: 'U+2610', category: 'combination' },
   { id: '92', symbol: '☑️', name: '选中复选框', name_en: 'Ballot Box with Check', name_ja: 'チェック付き投票箱', unicode: 'U+2611', category: 'combination' },
   { id: '93', symbol: '☒', name: '叉号复选框', name_en: 'Ballot Box with X', name_ja: 'X付き投票箱', unicode: 'U+2612', category: 'combination' },
@@ -167,8 +144,6 @@ export const symbols: Symbol[] = [
   { id: '98', symbol: '▦', name: '格子方框', name_en: 'Square with Orthogonal Crosshatch Fill', name_ja: '格子で塗りつぶされた四角', unicode: 'U+25A6', category: 'combination' },
   { id: '99', symbol: '▧', name: '对角线方框', name_en: 'Square with Upper Left to Lower Right Fill', name_ja: '左上から右下への塗りつぶし四角', unicode: 'U+25A7', category: 'combination' },
   { id: '100', symbol: '▨', name: '反对角线方框', name_en: 'Square with Lower Left to Upper Right Fill', name_ja: '左下から右上への塗りつぶし四角', unicode: 'U+25A8', category: 'combination' },
-  
-  // 各地区常用符号
   { id: '101', symbol: '§', name: '节号', name_en: 'Section Sign', name_ja: '節記号', unicode: 'U+00A7', category: 'regional' },
   { id: '102', symbol: '¶', name: '段落符号', name_en: 'Pilcrow Sign', name_ja: '段落記号', unicode: 'U+00B6', category: 'regional' },
   { id: '103', symbol: '†', name: '十字架', name_en: 'Dagger', name_ja: 'ダガー', unicode: 'U+2020', category: 'regional' },
@@ -179,8 +154,6 @@ export const symbols: Symbol[] = [
   { id: '108', symbol: '″', name: '秒符号', name_en: 'Double Prime', name_ja: 'ダブルプライム', unicode: 'U+2033', category: 'regional' },
   { id: '109', symbol: '‴', name: '三重素数', name_en: 'Triple Prime', name_ja: 'トリプルプライム', unicode: 'U+2034', category: 'regional' },
   { id: '110', symbol: '※', name: '参考标记', name_en: 'Reference Mark', name_ja: '参照記号', unicode: 'U+203B', category: 'regional' },
-  
-  // 更多数学符号
   { id: '111', symbol: '±', name: '正负号', name_en: 'Plus-Minus Sign', name_ja: 'プラスマイナス記号', unicode: 'U+00B1', category: 'mathematical' },
   { id: '112', symbol: '∓', name: '负正号', name_en: 'Minus-Plus Sign', name_ja: 'マイナスプラス記号', unicode: 'U+2213', category: 'mathematical' },
   { id: '113', symbol: '√', name: '根号', name_en: 'Square Root', name_ja: '平方根', unicode: 'U+221A', category: 'mathematical' },
@@ -191,29 +164,22 @@ export const symbols: Symbol[] = [
   { id: '118', symbol: '∥', name: '平行', name_en: 'Parallel To', name_ja: '平行', unicode: 'U+2225', category: 'mathematical' },
   { id: '119', symbol: '∦', name: '不平行', name_en: 'Not Parallel To', name_ja: '平行でない', unicode: 'U+2226', category: 'mathematical' },
   { id: '120', symbol: '∧', name: '逻辑与', name_en: 'Logical And', name_ja: '論理積', unicode: 'U+2227', category: 'mathematical' },
-  
-  // 更多货币符号
   { id: '121', symbol: '¢', name: '美分', name_en: 'Cent', name_ja: 'セント', unicode: 'U+00A2', category: 'currency' },
   { id: '122', symbol: '₩', name: '韩元', name_en: 'Won', name_ja: 'ウォン', unicode: 'U+20A9', category: 'currency' },
   { id: '123', symbol: '₫', name: '越南盾', name_en: 'Dong', name_ja: 'ドン', unicode: 'U+20AB', category: 'currency' },
   { id: '124', symbol: '₱', name: '菲律宾比索', name_en: 'Peso', name_ja: 'ペソ', unicode: 'U+20B1', category: 'currency' },
-  { id: '125', symbol: '₹', name: '印度卢比', name_en: 'Indian Rupee', name_ja: 'インドルピー', unicode: 'U+20B9', category: 'currency' },
   { id: '338', symbol: '₡', name: '哥斯达黎加科朗', name_en: 'Costa Rican Colón', name_ja: 'コスタリカコロン', unicode: 'U+20A1', category: 'currency' },
   { id: '339', symbol: '₦', name: '尼日利亚奈拉', name_en: 'Naira', name_ja: 'ナイラ', unicode: 'U+20A6', category: 'currency' },
   { id: '340', symbol: '₨', name: '印度卢比(旧)', name_en: 'Rupee (old)', name_ja: 'ルピー（旧）', unicode: 'U+20A8', category: 'currency' },
-  { id: '341', symbol: '₩', name: '韩元', name_en: 'Won', name_ja: 'ウォン', unicode: 'U+20A9', category: 'currency' },
   { id: '342', symbol: '₪', name: '以色列谢克尔', name_en: 'Shekel', name_ja: 'シェケル', unicode: 'U+20AA', category: 'currency' },
   { id: '343', symbol: '₵', name: '加纳塞迪', name_en: 'Cedi', name_ja: 'セディ', unicode: 'U+20B5', category: 'currency' },
   { id: '344', symbol: '₸', name: '哈萨克斯坦坚戈', name_en: 'Tenge', name_ja: 'テンゲ', unicode: 'U+20B8', category: 'currency' },
   { id: '345', symbol: '₼', name: '阿塞拜疆马纳特', name_en: 'Manat', name_ja: 'マナト', unicode: 'U+20BC', category: 'currency' },
-  { id: '346', symbol: '₽', name: '俄罗斯卢布', name_en: 'Russian Ruble', name_ja: 'ロシアルーブル', unicode: 'U+20BD', category: 'currency' },
   { id: '347', symbol: '＄', name: '全角美元符号', name_en: 'Fullwidth Dollar Sign', name_ja: '全角ドル記号', unicode: 'U+FF04', category: 'currency' },
   { id: '348', symbol: '￠', name: '全角美分符号', name_en: 'Fullwidth Cent Sign', name_ja: '全角セント記号', unicode: 'U+FFE0', category: 'currency' },
   { id: '349', symbol: '￡', name: '全角英镑符号', name_en: 'Fullwidth Pound Sign', name_ja: '全角ポンド記号', unicode: 'U+FFE1', category: 'currency' },
   { id: '350', symbol: '￥', name: '全角日元符号', name_en: 'Fullwidth Yen Sign', name_ja: '全角円記号', unicode: 'U+FFE5', category: 'currency' },
   { id: '351', symbol: '￦', name: '全角韩元符号', name_en: 'Fullwidth Won Sign', name_ja: '全角ウォン記号', unicode: 'U+FFE6', category: 'currency' },
-  
-  // 更多箭头符号
   { id: '126', symbol: '↖', name: '左上箭头', name_en: 'North West Arrow', name_ja: '北西矢印', unicode: 'U+2196', category: 'arrows' },
   { id: '127', symbol: '↗', name: '右上箭头', name_en: 'North East Arrow', name_ja: '北東矢印', unicode: 'U+2197', category: 'arrows' },
   { id: '128', symbol: '↘', name: '右下箭头', name_en: 'South East Arrow', name_ja: '南東矢印', unicode: 'U+2198', category: 'arrows' },
@@ -236,8 +202,6 @@ export const symbols: Symbol[] = [
   { id: '361', symbol: '⭊', name: '向下箭头', name_en: 'Downwards Triangle-Headed Arrow', name_ja: '下向き三角矢印', unicode: 'U+2B4A', category: 'arrows' },
   { id: '362', symbol: '⭋', name: '向左箭头', name_en: 'Leftwards Triangle-Headed Arrow', name_ja: '左向き三角矢印', unicode: 'U+2B4B', category: 'arrows' },
   { id: '363', symbol: '⭌', name: '向右箭头', name_en: 'Rightwards Triangle-Headed Arrow', name_ja: '右向き三角矢印', unicode: 'U+2B4C', category: 'arrows' },
-  
-  // 希腊字母 (大写)
   { id: '136', symbol: 'Α', name: 'Alpha大写', name_en: 'Alpha (uppercase)', name_ja: 'アルファ大文字', unicode: 'U+0391', category: 'mathematical' },
   { id: '137', symbol: 'Β', name: 'Beta大写', name_en: 'Beta (uppercase)', name_ja: 'ベータ大文字', unicode: 'U+0392', category: 'mathematical' },
   { id: '138', symbol: 'Γ', name: 'Gamma大写', name_en: 'Gamma (uppercase)', name_ja: 'ガンマ大文字', unicode: 'U+0393', category: 'mathematical' },
@@ -262,8 +226,6 @@ export const symbols: Symbol[] = [
   { id: '157', symbol: 'Χ', name: 'Chi大写', name_en: 'Chi (uppercase)', name_ja: 'カイ大文字', unicode: 'U+03A7', category: 'mathematical' },
   { id: '158', symbol: 'Ψ', name: 'Psi大写', name_en: 'Psi (uppercase)', name_ja: 'プサイ大文字', unicode: 'U+03A8', category: 'mathematical' },
   { id: '159', symbol: 'Ω', name: 'Omega大写', name_en: 'Omega (uppercase)', name_ja: 'オメガ大文字', unicode: 'U+03A9', category: 'mathematical' },
-  
-  // 希腊字母 (小写)
   { id: '160', symbol: 'α', name: 'alpha小写', name_en: 'Alpha (lowercase)', name_ja: 'アルファ小文字', unicode: 'U+03B1', category: 'mathematical' },
   { id: '161', symbol: 'β', name: 'beta小写', name_en: 'Beta (lowercase)', name_ja: 'ベータ小文字', unicode: 'U+03B2', category: 'mathematical' },
   { id: '162', symbol: 'γ', name: 'gamma小写', name_en: 'Gamma (lowercase)', name_ja: 'ガンマ小文字', unicode: 'U+03B3', category: 'mathematical' },
@@ -289,18 +251,6 @@ export const symbols: Symbol[] = [
   { id: '182', symbol: 'χ', name: 'chi小写', name_en: 'Chi (lowercase)', name_ja: 'カイ小文字', unicode: 'U+03C7', category: 'mathematical' },
   { id: '183', symbol: 'ψ', name: 'psi小写', name_en: 'Psi (lowercase)', name_ja: 'プサイ小文字', unicode: 'U+03C8', category: 'mathematical' },
   { id: '184', symbol: 'ω', name: 'omega小写', name_en: 'Omega (lowercase)', name_ja: 'オメガ小文字', unicode: 'U+03C9', category: 'mathematical' },
-  
-  // 更多数学符号
-  { id: '185', symbol: '±', name: '正负号', name_en: 'Plus-minus sign', name_ja: 'プラスマイナス記号', unicode: 'U+00B1', category: 'mathematical' },
-  { id: '186', symbol: '∓', name: '负正号', name_en: 'Minus-plus sign', name_ja: 'マイナスプラス記号', unicode: 'U+2213', category: 'mathematical' },
-  { id: '187', symbol: '√', name: '根号', name_en: 'Square root', name_ja: '平方根', unicode: 'U+221A', category: 'mathematical' },
-  { id: '188', symbol: '∛', name: '立方根', name_en: 'Cube root', name_ja: '立方根', unicode: 'U+221B', category: 'mathematical' },
-  { id: '189', symbol: '∜', name: '四次方根', name_en: 'Fourth root', name_ja: '四次方根', unicode: 'U+221C', category: 'mathematical' },
-  { id: '190', symbol: '∝', name: '正比于', name_en: 'Proportional to', name_ja: '比例', unicode: 'U+221D', category: 'mathematical' },
-  { id: '191', symbol: '∠', name: '角度', name_en: 'Angle', name_ja: '角度', unicode: 'U+2220', category: 'mathematical' },
-  { id: '192', symbol: '∥', name: '平行', name_en: 'Parallel', name_ja: '平行', unicode: 'U+2225', category: 'mathematical' },
-  { id: '193', symbol: '∦', name: '不平行', name_en: 'Not parallel', name_ja: '平行でない', unicode: 'U+2226', category: 'mathematical' },
-  { id: '194', symbol: '∧', name: '逻辑与', name_en: 'Logical AND', name_ja: '論理積', unicode: 'U+2227', category: 'mathematical' },
   { id: '195', symbol: '∨', name: '逻辑或', name_en: 'Logical Or', name_ja: '論理和', unicode: 'U+2228', category: 'mathematical' },
   { id: '196', symbol: '¬', name: '逻辑非', name_en: 'Logical Not', name_ja: '否定', unicode: 'U+00AC', category: 'mathematical' },
   { id: '197', symbol: '∩', name: '交集', name_en: 'Intersection', name_ja: '積集合', unicode: 'U+2229', category: 'mathematical' },
@@ -317,10 +267,7 @@ export const symbols: Symbol[] = [
   { id: '208', symbol: '∴', name: '所以', name_en: 'Therefore', name_ja: 'ゆえに', unicode: 'U+2234', category: 'mathematical' },
   { id: '209', symbol: '∵', name: '因为', name_en: 'Because', name_ja: '因为', unicode: 'U+2235', category: 'mathematical' },
   { id: '210', symbol: '∎', name: '证毕', name_en: 'End Of Proof', name_ja: '証明終了', unicode: 'U+220E', category: 'mathematical' },
-  { id: '211', symbol: '∞', name: '无穷大', name_en: 'Infinity', name_ja: '無限大', unicode: 'U+221E', category: 'mathematical' },
   { id: '212', symbol: '∏', name: '连乘', name_en: 'N-Ary Product', name_ja: '直積', unicode: 'U+220F', category: 'mathematical' },
-  { id: '213', symbol: '∑', name: '求和', name_en: 'N-Ary Summation', name_ja: '総和', unicode: 'U+2211', category: 'mathematical' },
-  { id: '214', symbol: '∫', name: '积分', name_en: 'Integral', name_ja: '積分', unicode: 'U+222B', category: 'mathematical' },
   { id: '215', symbol: '∬', name: '二重积分', name_en: 'Double Integral', name_ja: '二重積分', unicode: 'U+222C', category: 'mathematical' },
   { id: '216', symbol: '∭', name: '三重积分', name_en: 'Triple Integral', name_ja: '三重積分', unicode: 'U+222D', category: 'mathematical' },
   { id: '217', symbol: '∮', name: '环路积分', name_en: 'Contour Integral', name_ja: '周回積分', unicode: 'U+222E', category: 'mathematical' },
@@ -331,17 +278,12 @@ export const symbols: Symbol[] = [
   { id: '222', symbol: '≡', name: '恒等于', name_en: 'Identical To', name_ja: '恒等', unicode: 'U+2261', category: 'mathematical' },
   { id: '223', symbol: '≢', name: '不恒等', name_en: 'Not Identical To', name_ja: '非恒等', unicode: 'U+2262', category: 'mathematical' },
   { id: '224', symbol: '≅', name: '全等', name_en: 'Approximately Equal To', name_ja: '近似', unicode: 'U+2245', category: 'mathematical' },
-  { id: '225', symbol: '≈', name: '约等于', name_en: 'Almost Equal To', name_ja: 'ほぼ等しい', unicode: 'U+2248', category: 'mathematical' },
   { id: '226', symbol: '∼', name: '相似', name_en: 'Tilde Operator', name_ja: 'チルダ演算子', unicode: 'U+223C', category: 'mathematical' },
   { id: '227', symbol: '∽', name: '反比', name_en: 'Reversed Tilde', name_ja: '逆チルダ', unicode: 'U+223D', category: 'mathematical' },
   { id: '228', symbol: '∶', name: '比例', name_en: 'Ratio', name_ja: '比', unicode: 'U+2236', category: 'mathematical' },
   { id: '229', symbol: '∷', name: '成比例', name_en: 'Proportion', name_ja: '比例式', unicode: 'U+2237', category: 'mathematical' },
-  
-  // 更多表情符号
   { id: '230', symbol: '😂', name: '大笑', name_en: 'Face With Tears of Joy', name_ja: '涙笑い', unicode: 'U+1F602', category: 'emoticons' },
   { id: '231', symbol: '😘', name: '飞吻', name_en: 'Face Throwing a Kiss', name_ja: '投げキッス', unicode: 'U+1F618', category: 'emoticons' },
-  { id: '232', symbol: '😍', name: '心型眼', name_en: 'Smiling Face with Heart-Eyes', name_ja: 'ハート目', unicode: 'U+1F60D', category: 'emoticons' },
-  { id: '233', symbol: '😎', name: '太阳镜', name_en: 'Smiling Face with Sunglasses', name_ja: 'サングラス', unicode: 'U+1F60E', category: 'emoticons' },
   { id: '234', symbol: '😏', name: '坏笑', name_en: 'Smirking Face', name_ja: 'にやり', unicode: 'U+1F60F', category: 'emoticons' },
   { id: '235', symbol: '😒', name: '无语', name_en: 'Unamused Face', name_ja: '不満', unicode: 'U+1F612', category: 'emoticons' },
   { id: '236', symbol: '😓', name: '冷汗', name_en: 'Face with Cold Sweat', name_ja: '冷や汗', unicode: 'U+1F613', category: 'emoticons' },
@@ -355,7 +297,6 @@ export const symbols: Symbol[] = [
   { id: '244', symbol: '😞', name: '失望', name_en: 'Disappointed Face', name_ja: '失望', unicode: 'U+1F61E', category: 'emoticons' },
   { id: '245', symbol: '😠', name: '生气', name_en: 'Angry Face', name_ja: '怒り', unicode: 'U+1F620', category: 'emoticons' },
   { id: '246', symbol: '😡', name: '感小生气', name_en: 'Pouting Face', name_ja: 'ふくれっ面', unicode: 'U+1F621', category: 'emoticons' },
-  { id: '247', symbol: '😢', name: '哭泣', name_en: 'Crying Face', name_ja: '泣き', unicode: 'U+1F622', category: 'emoticons' },
   { id: '248', symbol: '😣', name: '坚持', name_en: 'Persevering Face', name_ja: 'がまん', unicode: 'U+1F623', category: 'emoticons' },
   { id: '249', symbol: '😤', name: '勝利', name_en: 'Face with Look of Triumph', name_ja: '勝ち誇り', unicode: 'U+1F624', category: 'emoticons' },
   { id: '250', symbol: '😥', name: '失望但释然', name_en: 'Disappointed but Relieved Face', name_ja: '失望したけど安心', unicode: 'U+1F625', category: 'emoticons' },
@@ -379,8 +320,6 @@ export const symbols: Symbol[] = [
   { id: '268', symbol: '😾', name: '生气猫', name_en: 'Pouting Cat Face', name_ja: 'ふくれっ面猫', unicode: 'U+1F63E', category: 'emoticons' },
   { id: '269', symbol: '😿', name: '哭猫', name_en: 'Crying Cat Face', name_ja: '泣き猫', unicode: 'U+1F63F', category: 'emoticons' },
   { id: '270', symbol: '🙀', name: '疲惫猫', name_en: 'Weary Cat Face', name_ja: '疲労猫', unicode: 'U+1F640', category: 'emoticons' },
-  
-  // 手势和人物符号
   { id: '271', symbol: '👊', name: '出拳', name_en: 'Fisted Hand Sign', name_ja: 'グー', unicode: 'U+1F44A', category: 'emoticons' },
   { id: '272', symbol: '👋', name: '挥手', name_en: 'Waving Hand Sign', name_ja: '手を振る', unicode: 'U+1F44B', category: 'emoticons' },
   { id: '273', symbol: '👌', name: '好的', name_en: 'OK Hand Sign', name_ja: 'OK', unicode: 'U+1F44C', category: 'emoticons' },
@@ -397,8 +336,6 @@ export const symbols: Symbol[] = [
   { id: '284', symbol: '✋', name: '手掌', name_en: 'Raised Hand', name_ja: '手のひら', unicode: 'U+270B', category: 'emoticons' },
   { id: '285', symbol: '✌️', name: '胜利手势', name_en: 'Victory Hand', name_ja: 'ピース', unicode: 'U+270C', category: 'emoticons' },
   { id: '286', symbol: '✍️', name: '写作', name_en: 'Writing Hand', name_ja: '筆記', unicode: 'U+270D', category: 'emoticons' },
-  
-  // 心形和符号
   { id: '287', symbol: '♥️', name: '红心', name_en: 'Black Heart Suit', name_ja: 'ハート', unicode: 'U+2665', category: 'emoticons' },
   { id: '288', symbol: '💓', name: '跳动的心', name_en: 'Beating Heart', name_ja: 'ドキドキ', unicode: 'U+1F493', category: 'emoticons' },
   { id: '289', symbol: '💔', name: '破碎的心', name_en: 'Broken Heart', name_ja: '割れた心', unicode: 'U+1F494', category: 'emoticons' },
@@ -413,9 +350,6 @@ export const symbols: Symbol[] = [
   { id: '298', symbol: '💝', name: '粉心', name_en: 'Heart with Ribbon', name_ja: 'リボン付き心', unicode: 'U+1F49D', category: 'emoticons' },
   { id: '299', symbol: '💞', name: '旋转的心', name_en: 'Revolving Hearts', name_ja: '回転する心', unicode: 'U+1F49E', category: 'emoticons' },
   { id: '300', symbol: '💟', name: '心饰', name_en: 'Heart Decoration', name_ja: 'ハート装飾', unicode: 'U+1F49F', category: 'emoticons' },
-  
-  // 更多技术和科学符号
-  { id: '301', symbol: '⚙️', name: '齿轮', name_en: 'Gear', name_ja: '歯車', unicode: 'U+2699', category: 'technical' },
   { id: '302', symbol: '⚛️', name: '原子符号', name_en: 'Atom Symbol', name_ja: '原子記号', unicode: 'U+269B', category: 'technical' },
   { id: '303', symbol: '☢️', name: '放射性', name_en: 'Radioactive Sign', name_ja: '放射能', unicode: 'U+2622', category: 'technical' },
   { id: '304', symbol: '☣️', name: '生物危险', name_en: 'Biohazard Sign', name_ja: 'バイオハザード', unicode: 'U+2623', category: 'technical' },
@@ -433,8 +367,6 @@ export const symbols: Symbol[] = [
   { id: '316', symbol: '📡', name: '卫星天线', name_en: 'Satellite Antenna', name_ja: '衛星アンテナ', unicode: 'U+1F4E1', category: 'technical' },
   { id: '317', symbol: '📶', name: '信号强度', name_en: 'Antenna with Bars', name_ja: '電波強度', unicode: 'U+1F4F6', category: 'technical' },
   { id: '318', symbol: '🌐', name: '地球网络', name_en: 'Globe with Meridians', name_ja: '地球と経線', unicode: 'U+1F310', category: 'technical' },
-  
-  // 星座符号
   { id: '319', symbol: '♈', name: '白羊座', name_en: 'Aries', name_ja: '牡羊座', unicode: 'U+2648', category: 'miscellaneous' },
   { id: '320', symbol: '♉', name: '金牛座', name_en: 'Taurus', name_ja: '牡牛座', unicode: 'U+2649', category: 'miscellaneous' },
   { id: '321', symbol: '♊', name: '双子座', name_en: 'Gemini', name_ja: '双子座', unicode: 'U+264A', category: 'miscellaneous' },
@@ -447,8 +379,6 @@ export const symbols: Symbol[] = [
   { id: '328', symbol: '♑', name: '摩羯座', name_en: 'Capricorn', name_ja: '山羊座', unicode: 'U+2651', category: 'zodiac' },
   { id: '329', symbol: '♒', name: '水瓶座', name_en: 'Aquarius', name_ja: '水瓶座', unicode: 'U+2652', category: 'zodiac' },
   { id: '330', symbol: '♓', name: '双鱼座', name_en: 'Pisces', name_ja: '魚座', unicode: 'U+2653', category: 'zodiac' },
-  
-  // 音乐符号
   { id: '331', symbol: '♩', name: '四分音符', name_en: 'Quarter Note', name_ja: '四分音符', unicode: 'U+2669', category: 'music' },
   { id: '332', symbol: '♪', name: '八分音符', name_en: 'Eighth Note', name_ja: '八分音符', unicode: 'U+266A', category: 'music' },
   { id: '333', symbol: '♫', name: '连音符', name_en: 'Beamed Eighth Notes', name_ja: '連符', unicode: 'U+266B', category: 'music' },
@@ -456,22 +386,16 @@ export const symbols: Symbol[] = [
   { id: '335', symbol: '♭', name: '降音符', name_en: 'Flat', name_ja: 'フラット', unicode: 'U+266D', category: 'music' },
   { id: '336', symbol: '♮', name: '还原音符', name_en: 'Natural', name_ja: 'ナチュラル', unicode: 'U+266E', category: 'music' },
   { id: '337', symbol: '♯', name: '升音符', name_en: 'Sharp', name_ja: 'シャープ', unicode: 'U+266F', category: 'music' },
-  
-  // 更多音乐符号
   { id: '501', symbol: '𝄞', name: '高音谱号', name_en: 'G Clef', name_ja: 'ト音記号', unicode: 'U+1D11E', category: 'music' },
   { id: '502', symbol: '𝄢', name: '低音谱号', name_en: 'F Clef', name_ja: 'ヘ音記号', unicode: 'U+1D122', category: 'music' },
   { id: '503', symbol: '𝄡', name: '中音谱号', name_en: 'C Clef', name_ja: 'ハ音記号', unicode: 'U+1D121', category: 'music' },
-  
-  // 法律商业符号
   { id: '504', symbol: '℗', name: '版权符号P', name_en: 'Sound Recording Copyright', name_ja: '音声録音著作権', unicode: 'U+2117', category: 'legal' },
   { id: '505', symbol: '℠', name: '服务标记', name_en: 'Service Mark', name_ja: 'サービスマーク', unicode: 'U+2120', category: 'legal' },
   { id: '506', symbol: '№', name: '编号', name_en: 'Numero Sign', name_ja: 'ナンバーサイン', unicode: 'U+2116', category: 'legal' },
   { id: '507', symbol: '℁', name: '地址标记', name_en: 'Addressed To The Subject', name_ja: '宛名', unicode: 'U+2101', category: 'legal' },
   { id: '508', symbol: '℅', name: '转交', name_en: 'Care Of', name_ja: '預り', unicode: 'U+2105', category: 'legal' },
-  { id: '509', name: '每个', symbol: '℆', name_en: 'Cada Una', name_ja: '各々', unicode: 'U+2106', category: 'legal' },
+  { id: '509', symbol: '℆', name: '每个', name_en: 'Cada Una', name_ja: '各々', unicode: 'U+2106', category: 'legal' },
   { id: '510', symbol: '⅍', name: '打', name_en: 'Per Ten', name_ja: '打', unicode: 'U+214D', category: 'legal' },
-  
-  // 宗教文化符号
   { id: '511', symbol: '✝', name: '拉丁十字', name_en: 'Latin Cross', name_ja: 'ラテン十字', unicode: 'U+271D', category: 'religious' },
   { id: '512', symbol: '☦', name: '东正教十字', name_en: 'Orthodox Cross', name_ja: '正教会十字', unicode: 'U+2626', category: 'religious' },
   { id: '513', symbol: '✡', name: '大卫之星', name_en: 'Star of David', name_ja: 'ダビデの星', unicode: 'U+2721', category: 'religious' },
@@ -484,8 +408,6 @@ export const symbols: Symbol[] = [
   { id: '520', symbol: '☥', name: '安卡符号', name_en: 'Ankh', name_ja: 'アンク', unicode: 'U+2625', category: 'religious' },
   { id: '521', symbol: '☊', name: '升交点', name_en: 'Ascending Node', name_ja: '昇交点', unicode: 'U+260A', category: 'religious' },
   { id: '522', symbol: '☋', name: '降交点', name_en: 'Descending Node', name_ja: '降交点', unicode: 'U+260B', category: 'religious' },
-  
-  // 游戏娱乐符号
   { id: '523', symbol: '♠', name: '黑桃', name_en: 'Black Spade Suit', name_ja: 'スペード', unicode: 'U+2660', category: 'gaming' },
   { id: '524', symbol: '♣', name: '梅花', name_en: 'Black Club Suit', name_ja: 'クラブ', unicode: 'U+2663', category: 'gaming' },
   { id: '525', symbol: '♥', name: '红桃', name_en: 'Black Heart Suit', name_ja: 'ハート', unicode: 'U+2665', category: 'gaming' },
@@ -498,8 +420,6 @@ export const symbols: Symbol[] = [
   { id: '532', symbol: '🎨', name: '调色板', name_en: 'Artist Palette', name_ja: 'パレット', unicode: 'U+1F3A8', category: 'gaming' },
   { id: '533', symbol: '🎬', name: '场记板', name_en: 'Clapper Board', name_ja: 'クラッパー', unicode: 'U+1F3AC', category: 'gaming' },
   { id: '534', symbol: '🎼', name: '乐谱', name_en: 'Musical Score', name_ja: '楽譜', unicode: 'U+1F3BC', category: 'gaming' },
-  
-  // 交通建筑符号
   { id: '535', symbol: '🚗', name: '汽车', name_en: 'Automobile', name_ja: '自動車', unicode: 'U+1F697', category: 'transport' },
   { id: '536', symbol: '🚙', name: 'SUV', name_en: 'Sport Utility Vehicle', name_ja: 'SUV', unicode: 'U+1F699', category: 'transport' },
   { id: '537', symbol: '🚌', name: '公交车', name_en: 'Bus', name_ja: 'バス', unicode: 'U+1F68C', category: 'transport' },
@@ -518,8 +438,6 @@ export const symbols: Symbol[] = [
   { id: '550', symbol: '🏭', name: '工厂', name_en: 'Factory', name_ja: '工場', unicode: 'U+1F3ED', category: 'transport' },
   { id: '551', symbol: '🏬', name: '商场', name_en: 'Department Store', name_ja: 'デパート', unicode: 'U+1F3EC', category: 'transport' },
   { id: '552', symbol: '🏰', name: '城堡', name_en: 'European Castle', name_ja: '城', unicode: 'U+1F3F0', category: 'transport' },
-  
-  // 自然环境符号
   { id: '553', symbol: '🌍', name: '地球非洲', name_en: 'Earth Globe Europe-Africa', name_ja: '地球ヨーロッパ・アフリカ', unicode: 'U+1F30D', category: 'nature' },
   { id: '554', symbol: '🌎', name: '地球美洲', name_en: 'Earth Globe Americas', name_ja: '地球アメリカ', unicode: 'U+1F30E', category: 'nature' },
   { id: '555', symbol: '🌏', name: '地球亚洲', name_en: 'Earth Globe Asia-Australia', name_ja: '地球アジア・オーストラリア', unicode: 'U+1F30F', category: 'nature' },
@@ -538,8 +456,6 @@ export const symbols: Symbol[] = [
   { id: '568', symbol: '🌺', name: '木槿花', name_en: 'Hibiscus', name_ja: 'ハイビスカス', unicode: 'U+1F33A', category: 'nature' },
   { id: '569', symbol: '🌸', name: '樱花', name_en: 'Cherry Blossom', name_ja: '桜', unicode: 'U+1F338', category: 'nature' },
   { id: '570', symbol: '🌼', name: '雏菊', name_en: 'Blossom', name_ja: '花', unicode: 'U+1F33C', category: 'nature' },
-  
-  // 食物生活符号
   { id: '571', symbol: '🍎', name: '苹果', name_en: 'Red Apple', name_ja: 'リンゴ', unicode: 'U+1F34E', category: 'food' },
   { id: '572', symbol: '🍌', name: '香蕉', name_en: 'Banana', name_ja: 'バナナ', unicode: 'U+1F34C', category: 'food' },
   { id: '573', symbol: '🍓', name: '草莓', name_en: 'Strawberry', name_ja: 'イチゴ', unicode: 'U+1F353', category: 'food' },
@@ -556,8 +472,6 @@ export const symbols: Symbol[] = [
   { id: '584', symbol: '🥄', name: '勺子', name_en: 'Spoon', name_ja: 'スプーン', unicode: 'U+1F944', category: 'food' },
   { id: '585', symbol: '🍴', name: '叉子和刀', name_en: 'Fork and Knife', name_ja: 'フォークとナイフ', unicode: 'U+1F374', category: 'food' },
   { id: '586', symbol: '🥢', name: '筷子', name_en: 'Chopsticks', name_ja: '箸', unicode: 'U+1F962', category: 'food' },
-  
-  // 运动健康符号
   { id: '587', symbol: '⚽', name: '足球', name_en: 'Soccer Ball', name_ja: 'サッカーボール', unicode: 'U+26BD', category: 'sports' },
   { id: '588', symbol: '🏀', name: '篮球', name_en: 'Basketball', name_ja: 'バスケットボール', unicode: 'U+1F3C0', category: 'sports' },
   { id: '589', symbol: '🏈', name: '美式足球', name_en: 'American Football', name_ja: 'アメリカンフットボール', unicode: 'U+1F3C8', category: 'sports' },
@@ -577,9 +491,6 @@ export const symbols: Symbol[] = [
   { id: '603', symbol: '🥇', name: '金牌', name_en: 'First Place Medal', name_ja: '金メダル', unicode: 'U+1F947', category: 'sports' },
   { id: '604', symbol: '🥈', name: '银牌', name_en: 'Second Place Medal', name_ja: '銀メダル', unicode: 'U+1F948', category: 'sports' },
   { id: '605', symbol: '🥉', name: '铜牌', name_en: 'Third Place Medal', name_ja: '銅メダル', unicode: 'U+1F949', category: 'sports' },
-  
-  // 科学工程符号  
-  { id: '606', symbol: '⚛️', name: '原子符号', name_en: 'Atom Symbol', name_ja: '原子記号', unicode: 'U+269B', category: 'science' },
   { id: '607', symbol: '🔬', name: '显微镜', name_en: 'Microscope', name_ja: '顕微鏡', unicode: 'U+1F52C', category: 'science' },
   { id: '608', symbol: '🧪', name: '试管', name_en: 'Test Tube', name_ja: '試験管', unicode: 'U+1F9EA', category: 'science' },
   { id: '609', symbol: '🧬', name: 'DNA', name_en: 'DNA', name_ja: 'DNA', unicode: 'U+1F9EC', category: 'science' },
@@ -590,45 +501,28 @@ export const symbols: Symbol[] = [
   { id: '614', symbol: '🌡️', name: '温度计', name_en: 'Thermometer', name_ja: '温度計', unicode: 'U+1F321', category: 'science' },
   { id: '615', symbol: '⚗️', name: '蒸馏器', name_en: 'Alembic', name_ja: '蒸留器', unicode: 'U+2697', category: 'science' },
   { id: '616', symbol: '🔭', name: '望远镜', name_en: 'Telescope', name_ja: '望遠鏡', unicode: 'U+1F52D', category: 'science' },
-  { id: '617', symbol: '📡', name: '卫星天线', name_en: 'Satellite Antenna', name_ja: '衛星アンテナ', unicode: 'U+1F4E1', category: 'science' },
-  { id: '618', symbol: '🔋', name: '电池', name_en: 'Battery', name_ja: '電池', unicode: 'U+1F50B', category: 'science' },
-  { id: '619', symbol: '⚡', name: '高压电', name_en: 'High Voltage', name_ja: '高電圧', unicode: 'U+26A1', category: 'science' },
-  { id: '620', symbol: '🔌', name: '电源插头', name_en: 'Electric Plug', name_ja: '電源プラグ', unicode: 'U+1F50C', category: 'science' },
   { id: '621', symbol: '💡', name: '灯泡', name_en: 'Light Bulb', name_ja: '電球', unicode: 'U+1F4A1', category: 'science' },
   { id: '622', symbol: '🔦', name: '手电筒', name_en: 'Flashlight', name_ja: '懐中電灯', unicode: 'U+1F526', category: 'science' },
   { id: '623', symbol: '🛸', name: 'UFO', name_en: 'Flying Saucer', name_ja: 'UFO', unicode: 'U+1F6F8', category: 'science' },
-  
-  // 更多标点符号
   { id: '624', symbol: '‹', name: '单左角引号', name_en: 'Single Left-Pointing Angle Quotation Mark', name_ja: '左角引用符', unicode: 'U+2039', category: 'punctuation' },
   { id: '625', symbol: '›', name: '单右角引号', name_en: 'Single Right-Pointing Angle Quotation Mark', name_ja: '右角引用符', unicode: 'U+203A', category: 'punctuation' },
   { id: '626', symbol: '«', name: '双左角引号', name_en: 'Left-Pointing Double Angle Quotation Mark', name_ja: '左二重角引用符', unicode: 'U+00AB', category: 'punctuation' },
   { id: '627', symbol: '»', name: '双右角引号', name_en: 'Right-Pointing Double Angle Quotation Mark', name_ja: '右二重角引用符', unicode: 'U+00BB', category: 'punctuation' },
   { id: '628', symbol: '‚', name: '单低引号', name_en: 'Single Low-9 Quotation Mark', name_ja: '下付き引用符', unicode: 'U+201A', category: 'punctuation' },
   { id: '629', symbol: '„', name: '双低引号', name_en: 'Double Low-9 Quotation Mark', name_ja: '下付き二重引用符', unicode: 'U+201E', category: 'punctuation' },
-  { id: '630', symbol: '‡', name: '双剑标', name_en: 'Double Dagger', name_ja: 'ダブルダガー', unicode: 'U+2021', category: 'punctuation' },
-  { id: '631', symbol: '§', name: '章节符号', name_en: 'Section Sign', name_ja: '節記号', unicode: 'U+00A7', category: 'punctuation' },
-  { id: '632', symbol: '¶', name: '段落符号', name_en: 'Pilcrow Sign', name_ja: '段落記号', unicode: 'U+00B6', category: 'punctuation' },
   { id: '633', symbol: '‖', name: '双竖线', name_en: 'Double Vertical Line', name_ja: '二重縦線', unicode: 'U+2016', category: 'punctuation' },
   { id: '634', symbol: '‼', name: '双感叹号', name_en: 'Double Exclamation Mark', name_ja: '二重感嘆符', unicode: 'U+203C', category: 'punctuation' },
   { id: '635', symbol: '⁇', name: '双问号', name_en: 'Double Question Mark', name_ja: '二重疑問符', unicode: 'U+2047', category: 'punctuation' },
   { id: '636', symbol: '⁈', name: '问感叹号', name_en: 'Question Exclamation Mark', name_ja: '疑問感嘆符', unicode: 'U+2048', category: 'punctuation' },
   { id: '637', symbol: '⁉', name: '感问号', name_en: 'Exclamation Question Mark', name_ja: '感嘆疑問符', unicode: 'U+2049', category: 'punctuation' },
-  
-  // 更多箭头符号
   { id: '638', symbol: '⤴️', name: '右弯箭头向上', name_en: 'Arrow Pointing Rightwards Then Curving Upwards', name_ja: '右上カーブ矢印', unicode: 'U+2934', category: 'arrows' },
   { id: '639', symbol: '⤵️', name: '右弯箭头向下', name_en: 'Arrow Pointing Rightwards Then Curving Downwards', name_ja: '右下カーブ矢印', unicode: 'U+2935', category: 'arrows' },
   { id: '640', symbol: '↩️', name: '左钩箭头', name_en: 'Leftwards Arrow with Hook', name_ja: '左フック矢印', unicode: 'U+21A9', category: 'arrows' },
   { id: '641', symbol: '↪️', name: '右钩箭头', name_en: 'Rightwards Arrow with Hook', name_ja: '右フック矢印', unicode: 'U+21AA', category: 'arrows' },
-  { id: '642', symbol: '↖', name: '左上箭头', name_en: 'North West Arrow', name_ja: '左上矢印', unicode: 'U+2196', category: 'arrows' },
-  { id: '643', symbol: '↗', name: '右上箭头', name_en: 'North East Arrow', name_ja: '右上矢印', unicode: 'U+2197', category: 'arrows' },
-  { id: '644', symbol: '↘', name: '右下箭头', name_en: 'South East Arrow', name_ja: '右下矢印', unicode: 'U+2198', category: 'arrows' },
-  { id: '645', symbol: '↙', name: '左下箭头', name_en: 'South West Arrow', name_ja: '左下矢印', unicode: 'U+2199', category: 'arrows' },
   { id: '646', symbol: '🔄', name: '循环箭头', name_en: 'Clockwise Rightwards and Leftwards Open Circle Arrows', name_ja: '循環矢印', unicode: 'U+1F504', category: 'arrows' },
   { id: '647', symbol: '🔃', name: '顺时针箭头', name_en: 'Clockwise Downwards and Upwards Open Circle Arrows', name_ja: '時計回り矢印', unicode: 'U+1F503', category: 'arrows' },
   { id: '648', symbol: '🔁', name: '重复箭头', name_en: 'Clockwise Rightwards and Leftwards Open Circle Arrows with Circled One Overlay', name_ja: '繰り返し矢印', unicode: 'U+1F501', category: 'arrows' },
   { id: '649', symbol: '🔀', name: '交叉箭头', name_en: 'Twisted Rightwards Arrows', name_ja: 'シャッフル矢印', unicode: 'U+1F500', category: 'arrows' },
-  
-  // 更多几何形状
   { id: '650', symbol: '▷', name: '右三角形', name_en: 'White Right-Pointing Triangle', name_ja: '右三角形', unicode: 'U+25B7', category: 'shapes' },
   { id: '651', symbol: '◁', name: '左三角形', name_en: 'White Left-Pointing Triangle', name_ja: '左三角形', unicode: 'U+25C1', category: 'shapes' },
   { id: '652', symbol: '▼', name: '下三角形', name_en: 'Black Down-Pointing Triangle', name_ja: '下三角形', unicode: 'U+25BC', category: 'shapes' },
@@ -641,8 +535,31 @@ export const symbols: Symbol[] = [
   { id: '659', symbol: '⬟', name: '五边形', name_en: 'Black Pentagon', name_ja: '黒五角形', unicode: 'U+2B1F', category: 'shapes' },
   { id: '660', symbol: '⬢', name: '六边形', name_en: 'Black Hexagon', name_ja: '黒六角形', unicode: 'U+2B22', category: 'shapes' },
   { id: '661', symbol: '⬣', name: '黑六边形', name_en: 'Horizontal Black Hexagon', name_ja: '水平黒六角形', unicode: 'U+2B23', category: 'shapes' },
-  { id: '662', symbol: '⭐', name: '中等星形', name_en: 'White Medium Star', name_ja: '中星', unicode: 'U+2B50', category: 'shapes' },
   { id: '663', symbol: '🌟', name: '发光星', name_en: 'Glowing Star', name_ja: '輝く星', unicode: 'U+1F31F', category: 'shapes' },
   { id: '664', symbol: '✦', name: '黑四角星', name_en: 'Black Four Pointed Star', name_ja: '黒四角星', unicode: 'U+2726', category: 'shapes' },
-  { id: '665', symbol: '✧', name: '白四角星', name_en: 'White Four Pointed Star', name_ja: '白四角星', unicode: 'U+2727', category: 'shapes' }
+  { id: '665', symbol: '✧', name: '白四角星', name_en: 'White Four Pointed Star', name_ja: '白四角星', unicode: 'U+2727', category: 'shapes' },
+  { id: '666', symbol: '♈', name: '白羊座', name_en: 'Aries', name_ja: '牡羊座', unicode: 'U+2648', category: 'zodiac' },
+  { id: '667', symbol: '♉', name: '金牛座', name_en: 'Taurus', name_ja: '牡牛座', unicode: 'U+2649', category: 'zodiac' },
+  { id: '668', symbol: '♊', name: '双子座', name_en: 'Gemini', name_ja: '双子座', unicode: 'U+264A', category: 'zodiac' },
+  { id: '669', symbol: '♋', name: '巨蟹座', name_en: 'Cancer', name_ja: '蟹座', unicode: 'U+264B', category: 'zodiac' },
+  { id: '670', symbol: '∋', name: '包含', name_en: 'Contains', name_ja: '含む', unicode: 'U+220B', category: 'mathematical' },
+  { id: '671', symbol: '∌', name: '不包含', name_en: 'Does Not Contain', name_ja: '含まない', unicode: 'U+220C', category: 'mathematical' },
+  { id: '672', symbol: '⊂', name: '真子集', name_en: 'Subset', name_ja: '真部分集合', unicode: 'U+2282', category: 'mathematical' },
+  { id: '673', symbol: '⊃', name: '真超集', name_en: 'Superset', name_ja: '真上位集合', unicode: 'U+2283', category: 'mathematical' },
+  { id: '674', symbol: '⊆', name: '子集', name_en: 'Subset Or Equal', name_ja: '部分集合', unicode: 'U+2286', category: 'mathematical' },
+  { id: '675', symbol: '⊇', name: '超集', name_en: 'Superset Or Equal', name_ja: '上位集合', unicode: 'U+2287', category: 'mathematical' },
+  { id: '676', symbol: '⊕', name: '异或', name_en: 'XOR', name_ja: '排他的論理和', unicode: 'U+2295', category: 'mathematical' },
+  { id: '677', symbol: '→', name: '蕴含', name_en: 'Implies', name_ja: '含意', unicode: 'U+2192', category: 'mathematical' },
+  { id: '678', symbol: '↔', name: '等价', name_en: 'If And Only If', name_ja: '同値', unicode: 'U+2194', category: 'mathematical' },
+  { id: '679', symbol: '₿', name: '比特币', name_en: 'Bitcoin', name_ja: 'ビットコイン', unicode: 'U+20BF', category: 'currency' },
+  { id: '680', symbol: '₭', name: '基普', name_en: 'Kip', name_ja: 'キープ', unicode: 'U+20AD', category: 'currency' },
+  { id: '681', symbol: '₮', name: '图格里克', name_en: 'Tugrik', name_ja: 'トゥグルグ', unicode: 'U+20AE', category: 'currency' },
+  { id: '682', symbol: '₯', name: '德拉克马', name_en: 'Drachma', name_ja: 'ドラクマ', unicode: 'U+20AF', category: 'currency' },
+  { id: '683', symbol: '₰', name: '比索', name_en: 'Peso', name_ja: 'ペソ', unicode: 'U+20B0', category: 'currency' },
+  { id: '684', symbol: '₲', name: '瓜拉尼', name_en: 'Guarani', name_ja: 'グアラニー', unicode: 'U+20B2', category: 'currency' },
+  { id: '685', symbol: '₳', name: '奥斯特拉尔', name_en: 'Austral', name_ja: 'アウストラル', unicode: 'U+20B3', category: 'currency' },
+  { id: '686', symbol: '₴', name: '格里夫纳', name_en: 'Hryvnia', name_ja: 'フリヴニャ', unicode: 'U+20B4', category: 'currency' },
+  { id: '687', symbol: '₶', name: '里弗尔', name_en: 'Livre', name_ja: 'リーブル', unicode: 'U+20B6', category: 'currency' },
+  { id: '688', symbol: '₷', name: '斯佩斯马克', name_en: 'Spesmilo', name_ja: 'スペスミーロ', unicode: 'U+20B7', category: 'currency' },
+  { id: '689', symbol: '₺', name: '土耳其里拉', name_en: 'Turkish Lira', name_ja: 'トルコリラ', unicode: 'U+20BA', category: 'currency' },
 ];

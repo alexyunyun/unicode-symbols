@@ -73,15 +73,6 @@
       "category": "technical"
     },
     {
-      "id": "301",
-      "symbol": "⚙️",
-      "name": "齿轮",
-      "name_en": "Gear",
-      "name_ja": "歯車",
-      "unicode": "U+2699",
-      "category": "technical"
-    },
-    {
       "id": "302",
       "symbol": "⚛️",
       "name": "原子符号",
@@ -235,5 +226,5 @@
       "category": "technical"
     }
   ],
-  "count": 25
+  "count": 24
 }

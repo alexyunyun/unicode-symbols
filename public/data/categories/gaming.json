@@ -28,15 +28,6 @@
       "category": "gaming"
     },
     {
-      "id": "525",
-      "symbol": "♥",
-      "name": "红桃",
-      "name_en": "Black Heart Suit",
-      "name_ja": "ハート",
-      "unicode": "U+2665",
-      "category": "gaming"
-    },
-    {
       "id": "526",
       "symbol": "♦",
       "name": "方块",
@@ -118,5 +109,5 @@
       "category": "gaming"
     }
   ],
-  "count": 12
+  "count": 11
 }

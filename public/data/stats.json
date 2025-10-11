@@ -1,46 +1,46 @@
 {
   "totalCategories": 22,
-  "totalSymbols": 528,
+  "totalSymbols": 480,
   "symbolsByCategory": [
     {
       "id": "mathematical",
       "name": "数学符号",
-      "count": 114
+      "count": 100
     },
     {
       "id": "currency",
       "name": "货币符号",
-      "count": 25
+      "count": 22
     },
     {
       "id": "arrows",
       "name": "箭头符号",
-      "count": 44
+      "count": 36
     },
     {
       "id": "punctuation",
       "name": "标点符号",
-      "count": 21
+      "count": 16
     },
     {
       "id": "shapes",
       "name": "几何图形",
-      "count": 24
+      "count": 23
     },
     {
       "id": "miscellaneous",
       "name": "其他符号",
-      "count": 13
+      "count": 9
     },
     {
       "id": "emoticons",
       "name": "表情符号",
-      "count": 91
+      "count": 81
     },
     {
       "id": "technical",
       "name": "技术符号",
-      "count": 25
+      "count": 24
     },
     {
       "id": "weather",
@@ -75,12 +75,12 @@
     {
       "id": "zodiac",
       "name": "星座占星符号",
-      "count": 8
+      "count": 12
     },
     {
       "id": "gaming",
       "name": "游戏娱乐符号",
-      "count": 12
+      "count": 11
     },
     {
       "id": "transport",
@@ -110,13 +110,8 @@
     {
       "id": "science",
       "name": "科学工程符号",
-      "count": 18
+      "count": 13
     }
   ],
-  "languages": [
-    "zh",
-    "en",
-    "ja"
-  ],
-  "exportTime": "2025-09-21T02:51:47.339Z"
+  "exportTime": "2025-10-11T06:02:30.646Z"
 }

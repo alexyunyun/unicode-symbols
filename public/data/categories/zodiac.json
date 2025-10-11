@@ -80,7 +80,43 @@
       "name_ja": "魚座",
       "unicode": "U+2653",
       "category": "zodiac"
+    },
+    {
+      "id": "666",
+      "symbol": "♈",
+      "name": "白羊座",
+      "name_en": "Aries",
+      "name_ja": "牡羊座",
+      "unicode": "U+2648",
+      "category": "zodiac"
+    },
+    {
+      "id": "667",
+      "symbol": "♉",
+      "name": "金牛座",
+      "name_en": "Taurus",
+      "name_ja": "牡牛座",
+      "unicode": "U+2649",
+      "category": "zodiac"
+    },
+    {
+      "id": "668",
+      "symbol": "♊",
+      "name": "双子座",
+      "name_en": "Gemini",
+      "name_ja": "双子座",
+      "unicode": "U+264A",
+      "category": "zodiac"
+    },
+    {
+      "id": "669",
+      "symbol": "♋",
+      "name": "巨蟹座",
+      "name_en": "Cancer",
+      "name_ja": "蟹座",
+      "unicode": "U+264B",
+      "category": "zodiac"
     }
   ],
-  "count": 8
+  "count": 12
 }

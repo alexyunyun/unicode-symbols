@@ -631,96 +631,6 @@
       "category": "mathematical"
     },
     {
-      "id": "185",
-      "symbol": "±",
-      "name": "正负号",
-      "name_en": "Plus-minus sign",
-      "name_ja": "プラスマイナス記号",
-      "unicode": "U+00B1",
-      "category": "mathematical"
-    },
-    {
-      "id": "186",
-      "symbol": "∓",
-      "name": "负正号",
-      "name_en": "Minus-plus sign",
-      "name_ja": "マイナスプラス記号",
-      "unicode": "U+2213",
-      "category": "mathematical"
-    },
-    {
-      "id": "187",
-      "symbol": "√",
-      "name": "根号",
-      "name_en": "Square root",
-      "name_ja": "平方根",
-      "unicode": "U+221A",
-      "category": "mathematical"
-    },
-    {
-      "id": "188",
-      "symbol": "∛",
-      "name": "立方根",
-      "name_en": "Cube root",
-      "name_ja": "立方根",
-      "unicode": "U+221B",
-      "category": "mathematical"
-    },
-    {
-      "id": "189",
-      "symbol": "∜",
-      "name": "四次方根",
-      "name_en": "Fourth root",
-      "name_ja": "四次方根",
-      "unicode": "U+221C",
-      "category": "mathematical"
-    },
-    {
-      "id": "190",
-      "symbol": "∝",
-      "name": "正比于",
-      "name_en": "Proportional to",
-      "name_ja": "比例",
-      "unicode": "U+221D",
-      "category": "mathematical"
-    },
-    {
-      "id": "191",
-      "symbol": "∠",
-      "name": "角度",
-      "name_en": "Angle",
-      "name_ja": "角度",
-      "unicode": "U+2220",
-      "category": "mathematical"
-    },
-    {
-      "id": "192",
-      "symbol": "∥",
-      "name": "平行",
-      "name_en": "Parallel",
-      "name_ja": "平行",
-      "unicode": "U+2225",
-      "category": "mathematical"
-    },
-    {
-      "id": "193",
-      "symbol": "∦",
-      "name": "不平行",
-      "name_en": "Not parallel",
-      "name_ja": "平行でない",
-      "unicode": "U+2226",
-      "category": "mathematical"
-    },
-    {
-      "id": "194",
-      "symbol": "∧",
-      "name": "逻辑与",
-      "name_en": "Logical AND",
-      "name_ja": "論理積",
-      "unicode": "U+2227",
-      "category": "mathematical"
-    },
-    {
       "id": "195",
       "symbol": "∨",
       "name": "逻辑或",
@@ -865,39 +775,12 @@
       "category": "mathematical"
     },
     {
-      "id": "211",
-      "symbol": "∞",
-      "name": "无穷大",
-      "name_en": "Infinity",
-      "name_ja": "無限大",
-      "unicode": "U+221E",
-      "category": "mathematical"
-    },
-    {
       "id": "212",
       "symbol": "∏",
       "name": "连乘",
       "name_en": "N-Ary Product",
       "name_ja": "直積",
       "unicode": "U+220F",
-      "category": "mathematical"
-    },
-    {
-      "id": "213",
-      "symbol": "∑",
-      "name": "求和",
-      "name_en": "N-Ary Summation",
-      "name_ja": "総和",
-      "unicode": "U+2211",
-      "category": "mathematical"
-    },
-    {
-      "id": "214",
-      "symbol": "∫",
-      "name": "积分",
-      "name_en": "Integral",
-      "name_ja": "積分",
-      "unicode": "U+222B",
       "category": "mathematical"
     },
     {
@@ -991,15 +874,6 @@
       "category": "mathematical"
     },
     {
-      "id": "225",
-      "symbol": "≈",
-      "name": "约等于",
-      "name_en": "Almost Equal To",
-      "name_ja": "ほぼ等しい",
-      "unicode": "U+2248",
-      "category": "mathematical"
-    },
-    {
       "id": "226",
       "symbol": "∼",
       "name": "相似",
@@ -1036,5 +910,5 @@
       "category": "mathematical"
     }
   ],
-  "count": 114
+  "count": 100
 }

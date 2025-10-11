@@ -190,15 +190,6 @@
       "category": "shapes"
     },
     {
-      "id": "662",
-      "symbol": "⭐",
-      "name": "中等星形",
-      "name_en": "White Medium Star",
-      "name_ja": "中星",
-      "unicode": "U+2B50",
-      "category": "shapes"
-    },
-    {
       "id": "663",
       "symbol": "🌟",
       "name": "发光星",
@@ -226,5 +217,5 @@
       "category": "shapes"
     }
   ],
-  "count": 24
+  "count": 23
 }
