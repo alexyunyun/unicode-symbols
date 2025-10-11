@@ -19,17 +19,27 @@ export const metadata: Metadata = {
     template: "%s · SymbolKit",
   },
   description:
-    "快速查找与复制 Unicode 符号，支持多种复制格式与批量操作，提供多语言搜索与收藏管理。",
+    "Browse and copy Unicode symbols fast — 12+ formats, multilingual search, favorites, batch actions. | 快速查找与复制 Unicode 符号，支持多种复制格式、搜索与收藏。",
   keywords: [
     "Unicode",
+    "Symbols",
+    "Special Characters",
+    "Text Symbols",
+    "HTML Entities",
+    "ASCII",
+    "Emoji",
+    "Copy",
+    "Bulk Copy",
+    "Favorites",
+    "Multilingual Search",
+    // 中文关键词
     "符号",
     "特殊字符",
-    "复制格式",
+    "文本符号",
+    "HTML 实体",
     "批量复制",
-    "文本美化",
-    "Text",
-    "Symbols",
-    "Copy",
+    "收藏",
+    "多语言搜索",
   ],
   authors: [{ name: "SymbolKit" }],
   robots: {
@@ -62,7 +72,9 @@ export const metadata: Metadata = {
     url: siteUrl,
     title: "SymbolKit",
     description:
-      "Browse and copy Unicode symbols with multiple formats, multilingual search, favorites, and responsive UI.",
+      "Browse and copy Unicode symbols — 12+ formats, multilingual search, favorites. | 快速复制 Unicode 符号，支持多格式与收藏管理。",
+    locale: "en_US",
+    alternateLocale: ["zh_CN", "ja_JP"],
     images: [
       {
         url: "/icon.svg",
@@ -77,7 +89,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: "SymbolKit",
     description:
-      "快速查找与复制 Unicode 符号，支持多种复制格式与收藏管理。",
+      "Find and copy Unicode symbols fast — 12+ formats, search, favorites. | 快速复制 Unicode 符号，支持多格式与收藏。",
     images: ["/icon.svg"],
   },
 };
@@ -92,7 +104,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="zh" suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning>
       <body className="antialiased">
         <ToastProvider>
           {children}

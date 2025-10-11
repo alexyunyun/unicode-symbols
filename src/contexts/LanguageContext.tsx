@@ -835,7 +835,7 @@ const LanguageContext = createContext<LanguageContextType | null>(null);
 
 // 翻译函数
 function translate(language: Language, key: string, params?: Record<string, string | number>): string {
-  const translations = TRANSLATIONS[language] || TRANSLATIONS.zh;
+  const translations = TRANSLATIONS[language] || TRANSLATIONS.en;
   let text = translations[key as keyof typeof translations] || key;
   
   // 如果是字符串数组，返回第一个元素或默认值
@@ -855,7 +855,7 @@ function translate(language: Language, key: string, params?: Record<string, stri
 
 // 获取数组的翻译函数
 function translateArray(language: Language, key: string): string[] {
-  const translations = TRANSLATIONS[language] || TRANSLATIONS.zh;
+  const translations = TRANSLATIONS[language] || TRANSLATIONS.en;
   const text = translations[key as keyof typeof translations];
   
   if (Array.isArray(text)) {
@@ -867,7 +867,7 @@ function translateArray(language: Language, key: string): string[] {
 
 // 语言Provider组件
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
-  const [language, setLanguage] = useState<Language>('zh');
+  const [language, setLanguage] = useState<Language>('en');
   const [mounted, setMounted] = useState(false);
 
   // 从localStorage加载语言设置
@@ -876,7 +876,25 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
     const savedLanguage = localStorage.getItem('language') as Language;
     if (savedLanguage && SUPPORTED_LANGUAGES.includes(savedLanguage)) {
       setLanguage(savedLanguage);
+      document.documentElement.lang = savedLanguage;
+      return;
     }
+
+    // 首访自动检测系统语言
+    const mapToSupported = (l: string | undefined): Language => {
+      const lower = (l || '').toLowerCase();
+      if (lower.startsWith('zh')) return 'zh';
+      if (lower.startsWith('ja')) return 'ja';
+      if (lower.startsWith('en')) return 'en';
+      return 'en';
+    };
+    const navLangs = typeof navigator !== 'undefined' && navigator.languages?.length
+      ? navigator.languages
+      : [typeof navigator !== 'undefined' ? navigator.language : 'en'];
+    const detected = mapToSupported(navLangs[0]) as Language;
+    setLanguage(detected);
+    localStorage.setItem('language', detected);
+    document.documentElement.lang = detected;
   }, []);
 
   // 保存语言设置到localStorage
