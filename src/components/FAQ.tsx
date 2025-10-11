@@ -98,6 +98,35 @@ const faqItems: FAQItem[] = [
     category: 'technical',
     icon: <Info className="h-4 w-4" />
   }
+  ,
+  {
+    id: '11',
+    questionKey: 'faq.items.privacy.question',
+    answerKey: 'faq.items.privacy.answer',
+    category: 'basic',
+    icon: <Info className="h-4 w-4" />
+  },
+  {
+    id: '12',
+    questionKey: 'faq.items.shortcuts.question',
+    answerKey: 'faq.items.shortcuts.answer',
+    category: 'basic',
+    icon: <Search className="h-4 w-4" />
+  },
+  {
+    id: '13',
+    questionKey: 'faq.items.contribute.question',
+    answerKey: 'faq.items.contribute.answer',
+    category: 'advanced',
+    icon: <HelpCircle className="h-4 w-4" />
+  },
+  {
+    id: '14',
+    questionKey: 'faq.items.data_source.question',
+    answerKey: 'faq.items.data_source.answer',
+    category: 'technical',
+    icon: <Info className="h-4 w-4" />
+  }
 ];
 
 export default function FAQ() {
@@ -226,12 +255,33 @@ export default function FAQ() {
                 {t('faq.contact.desc')}
               </p>
             </div>
-            <div className="flex justify-center gap-4 text-sm text-muted-foreground">
-              <span>{t('faq.contact.email')}</span>
-              <span>•</span>
-              <span>{t('faq.contact.github')}</span>
-              <span>•</span>
-              <span>{t('faq.contact.feedback')}</span>
+            <div className="flex justify-center">
+              <div className="flex flex-wrap items-center gap-3 text-sm">
+                <a
+                  href="mailto:q1020626977@163.com"
+                  className="underline decoration-dotted"
+                >
+                  公司邮箱：q1020626977@163.com
+                </a>
+                <span className="text-muted-foreground">·</span>
+                <a
+                  href="https://github.com/alexyunyun/unicode-symbols"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline decoration-dotted"
+                >
+                  GitHub 仓库
+                </a>
+                <span className="text-muted-foreground">·</span>
+                <a
+                  href="https://joychat.club"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline decoration-dotted"
+                >
+                  旋木晕晕
+                </a>
+              </div>
             </div>
           </div>
         </CardContent>

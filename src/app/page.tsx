@@ -27,6 +27,9 @@ function HomePage() {
   const [selectedSymbols, setSelectedSymbols] = useState<SymbolType[]>([]);
   const [categories, setCategories] = useState<SymbolCategory[]>([]);
   const [symbols, setSymbols] = useState<SymbolType[]>([]);
+  const [showAllFeatures, setShowAllFeatures] = useState(false);
+  const [showAllTech, setShowAllTech] = useState(false);
+  const [showAllSupport, setShowAllSupport] = useState(false);
 
   const { favorites } = useFavoritesStore();
 
@@ -243,14 +246,9 @@ function HomePage() {
                   {t('tips.usage.title')}
                 </h4>
                 <ul className="text-sm text-blue-600 dark:text-blue-400 space-y-1">
-                  {(() => {
-                    const items = t('tips.usage.items');
-                    return Array.isArray(items)
-                      ? items.map((item: string, index: number) => (
-                          <li key={index}>• {item}</li>
-                        ))
-                      : null;
-                  })()}
+                  {tArray('tips.usage.items').map((item: string, index: number) => (
+                    <li key={index}>• {item}</li>
+                  ))}
                 </ul>
               </div>
             </div>
@@ -289,44 +287,77 @@ function HomePage() {
                 <h4 className="font-semibold mb-2">
                   {t('footer.features.title')}
                 </h4>
-                <ul className="space-y-1">
-                  {(() => {
-                    const items = t('footer.features.items');
-                    return Array.isArray(items)
-                      ? items.map((item: string, index: number) => (
+                {(() => {
+                  const items = tArray('footer.features.items');
+                  const visible = showAllFeatures ? items : items.slice(0, 4);
+                  return (
+                    <>
+                      <ul className="space-y-1 text-sm">
+                        {visible.map((item: string, index: number) => (
                           <li key={index}>{item}</li>
-                        ))
-                      : null;
-                  })()}
-                </ul>
+                        ))}
+                      </ul>
+                      {items.length > 4 && (
+                        <button
+                          className="mt-1 text-xs text-muted-foreground hover:underline"
+                          onClick={() => setShowAllFeatures((v) => !v)}
+                        >
+                          {showAllFeatures ? t('footer.showLess') : t('footer.showMore')}
+                        </button>
+                      )}
+                    </>
+                  );
+                })()}
               </div>
               <div>
                 <h4 className="font-semibold mb-2">{t('footer.tech.title')}</h4>
-                <ul className="space-y-1">
-                  {(() => {
-                    const items = t('footer.tech.items');
-                    return Array.isArray(items)
-                      ? items.map((item: string, index: number) => (
+                {(() => {
+                  const items = tArray('footer.tech.items');
+                  const visible = showAllTech ? items : items.slice(0, 4);
+                  return (
+                    <>
+                      <ul className="space-y-1 text-sm">
+                        {visible.map((item: string, index: number) => (
                           <li key={index}>{item}</li>
-                        ))
-                      : null;
-                  })()}
-                </ul>
+                        ))}
+                      </ul>
+                      {items.length > 4 && (
+                        <button
+                          className="mt-1 text-xs text-muted-foreground hover:underline"
+                          onClick={() => setShowAllTech((v) => !v)}
+                        >
+                          {showAllTech ? t('footer.showLess') : t('footer.showMore')}
+                        </button>
+                      )}
+                    </>
+                  );
+                })()}
               </div>
               <div>
                 <h4 className="font-semibold mb-2">
                   {t('footer.support.title')}
                 </h4>
-                <ul className="space-y-1">
-                  {(() => {
-                    const items = t('footer.support.items');
-                    return Array.isArray(items)
-                      ? items.map((item: string, index: number) => (
+                {(() => {
+                  const items = tArray('footer.support.items');
+                  const visible = showAllSupport ? items : items.slice(0, 4);
+                  return (
+                    <>
+                      <ul className="space-y-1 text-sm">
+                        {visible.map((item: string, index: number) => (
                           <li key={index}>{item}</li>
-                        ))
-                      : null;
-                  })()}
-                </ul>
+                        ))}
+                      </ul>
+                      {items.length > 4 && (
+                        <button
+                          className="mt-1 text-xs text-muted-foreground hover:underline"
+                          onClick={() => setShowAllSupport((v) => !v)}
+                        >
+                          {showAllSupport ? t('footer.showLess') : t('footer.showMore')}
+                        </button>
+                      )}
+                    </>
+                  );
+                })()}
               </div>
             </div>
             <div className="pt-4 border-t">

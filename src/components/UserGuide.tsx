@@ -14,7 +14,7 @@ import {
 } from 'lucide-react';
 
 export default function UserGuide() {
-  const { t } = useLanguage();
+  const { t, tArray } = useLanguage();
   return (
     <div className="space-y-6">
       {/* 快速入门 */}
@@ -32,14 +32,9 @@ export default function UserGuide() {
                 {t('guide.quickStart.search.title')}
               </h3>
               <ul className="space-y-2 text-sm text-muted-foreground">
-                {(() => {
-                  const items = t('guide.quickStart.search.items');
-                  return Array.isArray(items)
-                    ? items.map((item: string, index: number) => (
-                        <li key={index}>• {item}</li>
-                      ))
-                    : null;
-                })()}
+                {tArray('guide.quickStart.search.items').map((item, index) => (
+                  <li key={index}>• {item}</li>
+                ))}
               </ul>
             </div>
             <div className="space-y-3">
@@ -47,17 +42,32 @@ export default function UserGuide() {
                 {t('guide.quickStart.category.title')}
               </h3>
               <ul className="space-y-2 text-sm text-muted-foreground">
-                {(() => {
-                  const items = t('guide.quickStart.category.items');
-                  return Array.isArray(items)
-                    ? items.map((item: string, index: number) => (
-                        <li key={index}>• {item}</li>
-                      ))
-                    : null;
-                })()}
+                {tArray('guide.quickStart.category.items').map((item, index) => (
+                  <li key={index}>• {item}</li>
+                ))}
               </ul>
             </div>
           </div>
+        </CardContent>
+      </Card>
+
+      {/* 概览与工作流 */}
+      <Card>
+        <CardHeader>
+          <CardTitle className="flex items-center gap-2">
+            <BookOpen className="h-5 w-5 text-cyan-600" />
+            {t('guide.overview.title')}
+          </CardTitle>
+        </CardHeader>
+        <CardContent>
+          <p className="text-sm text-muted-foreground mb-3">
+            {t('guide.overview.desc')}
+          </p>
+          <ul className="space-y-2 text-sm text-muted-foreground">
+            {tArray('guide.overview.items').map((item, index) => (
+              <li key={index}>• {item}</li>
+            ))}
+          </ul>
         </CardContent>
       </Card>
 
@@ -127,14 +137,19 @@ export default function UserGuide() {
               {t('guide.copy.formats.title')}
             </h4>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-2 text-sm">
-              {(() => {
-                const items = t('guide.copy.formats.items');
-                return Array.isArray(items)
-                  ? items.map((item: string, index: number) => (
-                      <div key={index}>• {item}</div>
-                    ))
-                  : null;
-              })()}
+              {tArray('guide.copy.formats.items').map((item, index) => (
+                <div key={index}>• {item}</div>
+              ))}
+            </div>
+            <div className="mt-4 p-4 bg-blue-50 dark:bg-blue-950/20 rounded-lg">
+              <h4 className="font-semibold text-blue-700 dark:text-blue-300 mb-2">
+                {t('guide.copy.formats.notes.title')}
+              </h4>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-2 text-sm">
+                {tArray('guide.copy.formats.notes.items').map((item, index) => (
+                  <div key={index}>• {item}</div>
+                ))}
+              </div>
             </div>
           </div>
         </CardContent>
@@ -265,6 +280,23 @@ export default function UserGuide() {
               </div>
             </div>
           </div>
+        </CardContent>
+      </Card>
+
+      {/* 兼容性与字体建议 */}
+      <Card>
+        <CardHeader>
+          <CardTitle className="flex items-center gap-2">
+            <Eye className="h-5 w-5 text-teal-600" />
+            {t('guide.tips.compat.title')}
+          </CardTitle>
+        </CardHeader>
+        <CardContent>
+          <ul className="space-y-2 text-sm text-muted-foreground">
+            {tArray('guide.tips.compat.items').map((item, index) => (
+              <li key={index}>• {item}</li>
+            ))}
+          </ul>
         </CardContent>
       </Card>
     </div>

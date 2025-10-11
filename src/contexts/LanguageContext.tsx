@@ -134,22 +134,34 @@ const TRANSLATIONS = {
     
     // 页脚
     'footer.features.title': '🎯 功能特色',
+    'footer.showMore': '展开更多',
+    'footer.showLess': '收起',
     'footer.features.items': [
-      '665+ Unicode 符号',
-      '22 个分类',
-      '12 种复制格式'
+      '一键复制与批量复制，支持 12 种格式',
+      '中英双语与符号直搜，智能匹配',
+      '分类导航与收藏管理，数据本地持久化',
+      '响应式布局与暗黑模式，跨平台一致体验',
+      '纯前端实现，不采集用户数据',
+      '多语言支持：中文 / 英文 / 日文',
+      '键盘快捷键与快速导航'
     ],
     'footer.tech.title': '🚀 技术架构',
     'footer.tech.items': [
-      'Next.js 15 + React 19',
-      'TypeScript + Tailwind CSS',
-      'shadcn/ui 组件库'
+      'Next.js 15 · React 19 · TypeScript',
+      'Tailwind CSS + shadcn/ui 组件库',
+      '数据源：静态 JSON + 校验/清洗脚本',
+      '状态管理：Zustand + React Context',
+      '性能优化：增量构建、按需渲染、轻量打包',
+      '国际化：自定义字典 + Context 提供 t/tArray',
+      '开发/部署：Turbopack 开发，静态站点易于托管'
     ],
     'footer.support.title': '💫 支持平台',
     'footer.support.items': [
-      '电脑、手机、平板',
-      '现代浏览器',
-      '暗黑/明亮主题'
+      '桌面/移动/平板；Chrome、Edge、Safari、Firefox',
+      '暗黑/明亮主题与高对比度模式',
+      '云托管与本地部署（静态站点）',
+      '推荐版本：Chrome 110+ / iOS 16+ / Android 10+',
+      '兼容静态托管平台，无需服务器环境'
     ],
     'footer.description': '🎆 快速复制 Unicode 符号 | 支持 {count}+ 个常用符号',
     'footer.made': 'Made with ❤️ using Next.js & shadcn/ui',
@@ -168,6 +180,15 @@ const TRANSLATIONS = {
       '包含22个主要分类',
       '每个分类显示符号数量'
     ],
+    'guide.overview.title': '概览与工作流',
+    'guide.overview.desc': '从搜索到复制到粘贴的完整路径',
+    'guide.overview.items': [
+      '1）在搜索框输入中文/英文/符号或Unicode码点',
+      '2）通过分类筛选缩小范围，或按住Ctrl多选',
+      '3）点击符号快速复制，或用“复制 ▼”选择格式',
+      '4）底部批量栏支持批量复制与清空选择',
+      '5）在“常用符号”管理并快速复用常见符号'
+    ],
     'guide.copy.title': '复制功能详解',
     'guide.copy.quick.title': '快速复制',
     'guide.copy.quick.desc': '直接点击符号即可复制到剪贴板，简单快捷',
@@ -183,6 +204,14 @@ const TRANSLATIONS = {
       'JavaScript', 'Python', 'Java/C#', 'LaTeX命令',
       'Markdown', 'XML/SVG', 'JSON格式', '文档格式'
     ],
+    'guide.copy.formats.notes.title': '格式选择建议',
+    'guide.copy.formats.notes.items': [
+      '网页开发：优先 HTML 实体或 Unicode',
+      'CSS：使用 content:"\\XXXX"',
+      '编程：选择对应语言的转义',
+      '文档：使用 Markdown/LaTeX',
+      '设计/导出：选用 XML/SVG 或原始符号'
+    ],
     'guide.favorites.title': '常用符号管理',
     'guide.favorites.add.title': '添加常用符号',
     'guide.favorites.add.desc': '在任意符号卡片上点击 ⭐ 按钮，即可将符号添加到常用符号列表',
@@ -191,6 +220,14 @@ const TRANSLATIONS = {
     'guide.favorites.manage.desc': '在常用符号区域可以快速访问、复制或删除已保存的符号',
     'guide.favorites.manage.action': '本地存储',
     'guide.favorites.warning': '📌 常用符号保存在浏览器本地存储中，清除浏览器数据会丢失这些设置',
+    'guide.tips.compat.title': '兼容性与字体建议',
+    'guide.tips.compat.items': [
+      '不同平台/字体支持度不一，建议保持系统/浏览器最新',
+      '网页中可用 HTML 实体确保兼容；文档启用插入特殊符号',
+      '显示方框或乱码时更换字体（如 Noto Emoji 等）',
+      '移动端部分键盘不支持特殊符号输入，建议复制粘贴',
+      '如遇问题参考 FAQ 或通过“联系我们”反馈'
+    ],
     'guide.shortcuts.title': '键盘快捷键',
     'guide.shortcuts.basic.title': '基础操作',
     'guide.shortcuts.basic.search': '搜索符号',
@@ -240,12 +277,20 @@ const TRANSLATIONS = {
     'faq.items.chat_software.answer': '部分聊天软件对特殊符号支持有限。建议先复制到文本编辑器确认符号正常，再尝试发送。不同平台的兼容性可能有所差异。',
     'faq.items.programming.question': '如何在编程中使用这些符号？',
     'faq.items.programming.answer': '提供多种编程语言格式：JavaScript(\\uXXXX)、Python(\\uXXXX)、Java(\\uXXXX)、C#(\\uXXXX)等。选择对应格式复制后直接在代码中使用。',
+    'faq.items.privacy.question': '是否收集或追踪用户数据？',
+    'faq.items.privacy.answer': '本项目为纯前端应用，不使用后端，不含统计或广告，不收集任何个人数据。收藏、偏好等仅保存在浏览器本地。',
+    'faq.items.shortcuts.question': '是否支持键盘快捷键与快速导航？',
+    'faq.items.shortcuts.answer': '支持。搜索、选择、复制、主题切换等均有快捷键；详见“使用说明”的快捷键章节，例如 Ctrl/Cmd+F 搜索、Ctrl/Cmd+点击多选等。',
+    'faq.items.contribute.question': '如何参与贡献或反馈问题？',
+    'faq.items.contribute.answer': '欢迎在 GitHub 仓库提交 Issue 或 PR：github.com/alexyunyun/unicode-symbols；也可通过“联系我们”中的邮箱反馈。',
+    'faq.items.data_source.question': '符号数据从哪里来？是否准确？',
+    'faq.items.data_source.answer': '数据来自静态 JSON，并结合脚本进行校验与清洗，基于 Unicode 标准整理；若发现错误或缺漏，欢迎反馈修正。',
     
     // 联系方式
     'faq.contact.title': '联系我们',
     'faq.contact.desc': '如果您有任何问题、建议或发现符号错误，欢迎通过以下方式联系我们：',
-    'faq.contact.email': '邮箱：support@unicode-symbols.com',
-    'faq.contact.github': 'GitHub：github.com/unicode-symbols',
+    'faq.contact.email': '邮箱：q1020626977@163.com',
+    'faq.contact.github': 'GitHub：github.com/alexyunyun/unicode-symbols',
     'faq.contact.feedback': '问题反馈'
   },
   
@@ -356,22 +401,34 @@ const TRANSLATIONS = {
     
     // Footer
     'footer.features.title': '🎯 Features',
+    'footer.showMore': 'Show more',
+    'footer.showLess': 'Show less',
     'footer.features.items': [
-      '665+ Unicode symbols',
-      '22 categories',
-      '12 copy formats'
+      'One-click & batch copy with 12 formats',
+      'Bilingual search (CN/EN) and direct symbol lookup',
+      'Category navigation & favorites with local persistence',
+      'Responsive layout and dark mode across devices',
+      'Pure frontend, no data collection',
+      'Internationalization: Chinese / English / Japanese',
+      'Keyboard shortcuts and quick navigation'
     ],
-    'footer.tech.title': '🚀 Tech Stack',
+    'footer.tech.title': '🚀 Tech Architecture',
     'footer.tech.items': [
-      'Next.js 15 + React 19',
-      'TypeScript + Tailwind CSS',
-      'shadcn/ui components'
+      'Next.js 15 · React 19 · TypeScript',
+      'Tailwind CSS + shadcn/ui components',
+      'Data: static JSON with validation/clean scripts',
+      'State: Zustand + React Context',
+      'Performance: incremental build, on-demand rendering, small bundle',
+      'Internationalization: custom dictionary via Context (t/tArray)',
+      'Dev/Deploy: Turbopack dev, static-site friendly'
     ],
     'footer.support.title': '💫 Supported Platforms',
     'footer.support.items': [
-      'Desktop, mobile, tablet',
-      'Modern browsers',
-      'Dark/light themes'
+      'Desktop/Mobile/Tablet; Chrome, Edge, Safari, Firefox',
+      'Dark/Light themes and High-contrast mode',
+      'Cloud hosting & local deployment (static site)',
+      'Recommended: Chrome 110+, iOS 16+, Android 10+',
+      'Serverless-friendly, works on static hosting'
     ],
     'footer.description': '🎆 Quick copy Unicode symbols | Support {count}+ common symbols',
     'footer.made': 'Made with ❤️ using Next.js & shadcn/ui',
@@ -390,6 +447,15 @@ const TRANSLATIONS = {
       'Contains 22 main categories',
       'Each category shows symbol count'
     ],
+    'guide.overview.title': 'Overview & Workflow',
+    'guide.overview.desc': 'Complete path from search to copy & paste',
+    'guide.overview.items': [
+      '1) Enter Chinese/English/symbol or Unicode code in search',
+      '2) Narrow down by category or hold Ctrl to multi-select',
+      '3) Click to quick copy or use "Copy ▼" to choose format',
+      '4) Use bottom batch bar for batch copy or clear selection',
+      '5) Manage and reuse frequent symbols in "Favorites"'
+    ],
     'guide.copy.title': 'Copy Feature Details',
     'guide.copy.quick.title': 'Quick Copy',
     'guide.copy.quick.desc': 'Click symbols directly to copy to clipboard, simple and fast',
@@ -405,6 +471,14 @@ const TRANSLATIONS = {
       'JavaScript', 'Python', 'Java/C#', 'LaTeX Command',
       'Markdown', 'XML/SVG', 'JSON Format', 'Document Format'
     ],
+    'guide.copy.formats.notes.title': 'Format Selection Tips',
+    'guide.copy.formats.notes.items': [
+      'Web: prefer HTML entity or Unicode',
+      'CSS: use content:"\\XXXX"',
+      'Programming: use language-specific escapes',
+      'Documents: use Markdown/LaTeX',
+      'Design/Export: use XML/SVG or raw symbol'
+    ],
     'guide.favorites.title': 'Favorite Symbol Management',
     'guide.favorites.add.title': 'Add Favorite Symbols',
     'guide.favorites.add.desc': 'Click the ⭐ button on any symbol card to add it to favorites',
@@ -413,6 +487,14 @@ const TRANSLATIONS = {
     'guide.favorites.manage.desc': 'Quick access, copy or delete saved symbols in the favorites section',
     'guide.favorites.manage.action': 'Local Storage',
     'guide.favorites.warning': '📌 Favorite symbols are saved in browser local storage, clearing browser data will lose these settings',
+    'guide.tips.compat.title': 'Compatibility & Font Tips',
+    'guide.tips.compat.items': [
+      'Support varies by platform/font; keep OS/browser up to date',
+      'Use HTML entity for web compatibility; enable special symbols in docs',
+      'If boxes/garbled appear, switch fonts (e.g., Noto Emoji)',
+      'Mobile keyboards may not support special inputs; copy-paste is recommended',
+      'Refer to FAQ or contact us if issues persist'
+    ],
     'guide.shortcuts.title': 'Keyboard Shortcuts',
     'guide.shortcuts.basic.title': 'Basic Operations',
     'guide.shortcuts.basic.search': 'Search symbols',
@@ -466,8 +548,8 @@ const TRANSLATIONS = {
     // Contact
     'faq.contact.title': 'Contact Us',
     'faq.contact.desc': 'If you have any questions, suggestions, or find symbol errors, please feel free to contact us through the following methods:',
-    'faq.contact.email': 'Email: support@unicode-symbols.com',
-    'faq.contact.github': 'GitHub: github.com/unicode-symbols',
+    'faq.contact.email': 'Email: q1020626977@163.com',
+    'faq.contact.github': 'GitHub: github.com/alexyunyun/unicode-symbols',
     'faq.contact.feedback': 'Feedback'
   },
   
@@ -575,22 +657,34 @@ const TRANSLATIONS = {
     
     // フッター
     'footer.features.title': '🎯 機能',
+    'footer.showMore': 'もっと見る',
+    'footer.showLess': '折りたたむ',
     'footer.features.items': [
-      '665+ Unicode記号',
-      '22カテゴリ',
-      '12コピー形式'
+      'ワンクリック/バッチコピー、12種類のフォーマット',
+      '中国語/英語/日本語の多言語検索と記号直接検索',
+      'カテゴリーナビとお気に入り管理、ローカル永続化',
+      'レスポンシブレイアウトとダークモード、デバイス横断',
+      '完全フロントエンド、ユーザーデータを収集しない',
+      '多言語対応：中文 / English / 日本語',
+      'キーボードショートカットとクイックナビ'
     ],
-    'footer.tech.title': '🚀 技術スタック',
+    'footer.tech.title': '🚀 技術アーキテクチャ',
     'footer.tech.items': [
-      'Next.js 15 + React 19',
-      'TypeScript + Tailwind CSS',
-      'shadcn/ui コンポーネント'
+      'Next.js 15 · React 19 · TypeScript',
+      'Tailwind CSS + shadcn/ui コンポーネント',
+      'データ：静的JSON＋検証/クリーンアップスクリプト',
+      '状態管理：Zustand + React Context',
+      'パフォーマンス：増分ビルド・オンデマンドレンダリング・軽量バンドル',
+      '国際化：カスタム辞書 + Context の t/tArray',
+      '開発/デプロイ：Turbopack 開発、静的サイトとして容易にホスティング'
     ],
     'footer.support.title': '💫 対応プラットフォーム',
     'footer.support.items': [
-      'デスクトップ、モバイル、タブレット',
-      'モダンブラウザ',
-      'ダーク/ライトテーマ'
+      'デスクトップ/モバイル/タブレット；Chrome・Edge・Safari・Firefox',
+      'ダーク/ライトテーマと高コントラストモード',
+      'クラウドホスティング/ローカルデプロイ（静的サイト）',
+      '推奨：Chrome 110+ / iOS 16+ / Android 10+',
+      'サーバーレス環境に適合、静的ホスティングで動作'
     ],
     'footer.description': '🎆 Unicode記号を素早くコピー | {count}+個の一般的な記号をサポート',
     'footer.made': 'Next.js & shadcn/ui で ❤️ を込めて作成',
@@ -609,6 +703,15 @@ const TRANSLATIONS = {
       '22のメインカテゴリーを含む',
       '各カテゴリーは記号数を表示'
     ],
+    'guide.overview.title': '概要とワークフロー',
+    'guide.overview.desc': '検索からコピー/貼り付けまでの流れ',
+    'guide.overview.items': [
+      '1）検索ボックスに中国語/英語/記号またはUnicodeコードを入力',
+      '2）カテゴリで絞り込み、またはCtrlを押しながら複数選択',
+      '3）記号をクリックしてクイックコピー、「コピー ▼」で形式を選択',
+      '4）下部のバッチバーで一括コピー/選択クリア',
+      '5）「お気に入り」で頻出記号を管理・再利用'
+    ],
     'guide.copy.title': 'コピー機能詳細',
     'guide.copy.quick.title': 'クイックコピー',
     'guide.copy.quick.desc': '記号を直接クリックしてクリップボードにコピー、簡単で高速',
@@ -624,6 +727,14 @@ const TRANSLATIONS = {
       'JavaScript', 'Python', 'Java/C#', 'LaTeXコマンド',
       'Markdown', 'XML/SVG', 'JSONフォーマット', 'ドキュメントフォーマット'
     ],
+    'guide.copy.formats.notes.title': 'フォーマット選択のヒント',
+    'guide.copy.formats.notes.items': [
+      'Web：HTMLエンティティまたはUnicodeを推奨',
+      'CSS：content:"\\XXXX" を使用',
+      'プログラミング：言語別のエスケープを使用',
+      'ドキュメント：Markdown/LaTeX を使用',
+      'デザイン/エクスポート：XML/SVG または生記号'
+    ],
     'guide.favorites.title': 'お気に入り記号管理',
     'guide.favorites.add.title': 'お気に入り記号を追加',
     'guide.favorites.add.desc': '任意の記号カードの ⭐ ボタンをクリックしてお気に入りに追加',
@@ -632,6 +743,14 @@ const TRANSLATIONS = {
     'guide.favorites.manage.desc': 'お気に入りセクションで保存された記号に素早くアクセス、コピー、削除',
     'guide.favorites.manage.action': 'ローカルストレージ',
     'guide.favorites.warning': '📌 お気に入り記号はブラウザのローカルストレージに保存され、ブラウザデータを消去すると失われます',
+    'guide.tips.compat.title': '互換性とフォントのヒント',
+    'guide.tips.compat.items': [
+      'プラットフォーム/フォントによりサポートが異なるため、OS/ブラウザを最新に保つ',
+      'Webでは互換性確保のためHTMLエンティティを使用、文書では特殊記号の挿入を有効化',
+      '豆腐・文字化けが出る場合はフォントを切り替え（例：Noto Emoji）',
+      'モバイルの一部キーボードは特殊入力をサポートしないため、コピー＆ペースト推奨',
+      '問題が続く場合はFAQを参照するか「お問い合わせ」から連絡'
+    ],
     'guide.shortcuts.title': 'キーボードショートカット',
     'guide.shortcuts.basic.title': '基本操作',
     'guide.shortcuts.basic.search': '記号を検索',
@@ -681,12 +800,20 @@ const TRANSLATIONS = {
     'faq.items.chat_software.answer': '一部のチャットソフトでは特殊記号のサポートが限定されています。まずはテキストエディタにコピーして記号が正常であることを確認してから送信することを推奨します。プラットフォームによって互換性が異なる場合があります。',
     'faq.items.programming.question': 'プログラミングでこれらの記号を使用するにはどうすればよいですか？',
     'faq.items.programming.answer': '複数のプログラミング言語形式を提供：JavaScript(\\uXXXX)、Python(\\uXXXX)、Java(\\uXXXX)、C#(\\uXXXX)など。対応する形式を選択してコピーし、コードで直接使用してください。',
+    'faq.items.privacy.question': 'ユーザーデータの収集や追跡はありますか？',
+    'faq.items.privacy.answer': 'いいえ。これはバックエンド・解析・広告のない純粋なフロントエンドアプリです。お気に入りや設定はブラウザにのみ保存されます。',
+    'faq.items.shortcuts.question': 'キーボードショートカットやクイックナビはありますか？',
+    'faq.items.shortcuts.answer': 'はい。検索、選択、コピー、テーマ切り替えなどのショートカットがあります。「使用説明」のショートカット欄を参照してください（例：Ctrl/Cmd+F 検索、Ctrl/Cmd+クリック 複数選択）。',
+    'faq.items.contribute.question': '貢献や不具合報告はどうすればいいですか？',
+    'faq.items.contribute.answer': 'GitHub で Issue/PR を歓迎します：github.com/alexyunyun/unicode-symbols。「お問い合わせ」のメールからも連絡可能です。',
+    'faq.items.data_source.question': '記号データの出所は？正確ですか？',
+    'faq.items.data_source.answer': 'データは Unicode 規格に基づき、静的 JSON と検証/クリーンスクリプトで整備しています。誤りや欠落を見つけた場合はご報告ください。',
     
     // 連絡先
     'faq.contact.title': 'お問い合わせ',
     'faq.contact.desc': 'ご質問、ご提案、記号の誤りなどがありましたら、以下の方法でお気軽にお問い合わせください：',
-    'faq.contact.email': 'メール：support@unicode-symbols.com',
-    'faq.contact.github': 'GitHub：github.com/unicode-symbols',
+    'faq.contact.email': 'メール：q1020626977@163.com',
+    'faq.contact.github': 'GitHub：github.com/alexyunyun/unicode-symbols',
     'faq.contact.feedback': 'フィードバック'
   }
 };
