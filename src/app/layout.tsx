@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import './globals.css';
 import { ToastProvider } from '@/contexts/ToastContext';
 import { ToastContainer } from '@/components/Toast';
+import { Analytics } from '@vercel/analytics/react';
 
 // 优先使用环境变量，其次使用 Vercel 动态域名，最后回退到本地开发端口
 const siteUrl = (() => {
@@ -92,6 +93,7 @@ export default function RootLayout({
         <ToastProvider>
           {children}
           <ToastContainer />
+          <Analytics />
         </ToastProvider>
       </body>
     </html>
