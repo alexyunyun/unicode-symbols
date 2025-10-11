@@ -3,7 +3,13 @@ import './globals.css';
 import { ToastProvider } from '@/contexts/ToastContext';
 import { ToastContainer } from '@/components/Toast';
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3003";
+// 优先使用环境变量，其次使用 Vercel 动态域名，最后回退到本地开发端口
+const siteUrl = (() => {
+  const envUrl = process.env.NEXT_PUBLIC_SITE_URL;
+  if (envUrl) return envUrl;
+  const vercel = process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : undefined;
+  return vercel || "http://localhost:3004";
+})();
 
 export const metadata: Metadata = {
   title: {

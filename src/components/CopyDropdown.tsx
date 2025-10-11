@@ -216,7 +216,7 @@ export default function CopyDropdown({ symbol, className }: CopyDropdownProps) {
   };
 
   const formats = getFormats(symbol, language);
-  console.log(formats);
+    // 移除调试输出，保持控制台干净
 
   return (
     <DropdownMenu>
