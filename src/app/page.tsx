@@ -5,6 +5,7 @@ import CategoryNav from '@/components/CategoryNav';
 import FAQ from '@/components/FAQ';
 import FavoriteSymbols from '@/components/FavoriteSymbols';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
+import LogoMark from '@/components/LogoMark';
 import QuickNav from '@/components/QuickNav';
 import SearchBar from '@/components/SearchBar';
 import SectionHeader from '@/components/SectionHeader';
@@ -12,13 +13,12 @@ import { SymbolGrid } from '@/components/SymbolCard';
 import ThemeToggle from '@/components/ThemeToggle';
 import { Badge } from '@/components/ui/badge';
 import UserGuide from '@/components/UserGuide';
-import LogoMark from '@/components/LogoMark';
 import { LanguageProvider, useLanguage } from '@/contexts/LanguageContext';
 import type { SymbolCategory, Symbol as SymbolType } from '@/data/symbols';
 import { useHydrationSafe } from '@/hooks/useHydrationSafe';
 import { loadData } from '@/lib/dataLoader';
 import { useFavoritesStore } from '@/store/favoritesStore';
-import { BookOpen, Grid3X3, HelpCircle, Star } from 'lucide-react';
+import { BookOpen, HelpCircle, Star } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 
 function HomePage() {
@@ -28,6 +28,7 @@ function HomePage() {
   const [selectedSymbols, setSelectedSymbols] = useState<SymbolType[]>([]);
   const [categories, setCategories] = useState<SymbolCategory[]>([]);
   const [symbols, setSymbols] = useState<SymbolType[]>([]);
+  const [isLoading, setIsLoading] = useState(true);
   const [showAllFeatures, setShowAllFeatures] = useState(false);
   const [showAllTech, setShowAllTech] = useState(false);
   const [showAllSupport, setShowAllSupport] = useState(false);
@@ -45,10 +46,12 @@ function HomePage() {
   // 并设置到本地状态
   useEffect(() => {
     (async () => {
+      setIsLoading(true);
       try {
         const { categories, symbols } = await loadData({ source: 'json' });
         setCategories(categories);
         setSymbols(symbols);
+        setIsLoading(false);
       } catch (e) {
         console.warn('Failed to load JSON data source, falling back:', e);
         const { categories, symbols } = await loadData({
@@ -56,6 +59,7 @@ function HomePage() {
         });
         setCategories(categories);
         setSymbols(symbols);
+        setIsLoading(false);
       }
     })();
   }, []);
@@ -140,12 +144,14 @@ function HomePage() {
               <h1 className="text-2xl font-bold bg-gradient-to-r from-primary to-primary/60 bg-clip-text text-transparent">
                 {t('nav.title')}
               </h1>
-              <Badge
-                variant="secondary"
-                className="hidden sm:inline-flex"
-              >
-                {t('sections.symbols.count', { count: symbols.length })}
-              </Badge>
+              {!isLoading && (
+                <Badge
+                  variant="secondary"
+                  className="hidden sm:inline-flex"
+                >
+                  {t('sections.symbols.count', { count: symbols.length })}
+                </Badge>
+              )}
             </div>
             <div className="flex items-center gap-2">
               <LanguageSwitcher />
@@ -157,7 +163,7 @@ function HomePage() {
 
       {/* 快速导航 */}
       <QuickNav
-        symbolCount={symbols.length}
+        symbolCount={isLoading ? undefined : symbols.length}
         favoriteCount={favorites.length}
       />
 
@@ -169,7 +175,7 @@ function HomePage() {
             title={t('sections.symbols.title') as string}
             description={t('sections.symbols.description') as string}
             icon={<LogoMark className="h-6 w-6" />}
-            count={symbols.length}
+            count={isLoading ? undefined : symbols.length}
           />
 
           {/* 搜索栏 */}
@@ -189,13 +195,29 @@ function HomePage() {
             </div>
           </div>
 
-          {/* 分类导航 */}
-          <CategoryNav
-            activeCategory={activeCategory}
-            onCategoryChange={setActiveCategory}
-            categories={categories}
-            symbolCounts={symbolCounts}
-          />
+          {/* 分类导航 / 加载骨架 */}
+          {isLoading ? (
+            <div className="space-y-4">
+              <div className="flex justify-center">
+                <div className="h-8 w-28 rounded-full bg-muted animate-pulse" />
+              </div>
+              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-3">
+                {Array.from({ length: 12 }).map((_, i) => (
+                  <div
+                    key={i}
+                    className="h-10 rounded-full bg-muted animate-pulse"
+                  />
+                ))}
+              </div>
+            </div>
+          ) : (
+            <CategoryNav
+              activeCategory={activeCategory}
+              onCategoryChange={setActiveCategory}
+              categories={categories}
+              symbolCounts={symbolCounts}
+            />
+          )}
 
           {/* 当前分类信息 */}
           {currentCategory && (
@@ -220,13 +242,24 @@ function HomePage() {
             </div>
           )}
 
-          {/* 符号网格 */}
-          <SymbolGrid
-            symbols={filteredSymbols}
-            selectedSymbols={selectedSymbols}
-            onSymbolSelect={handleSymbolSelect}
-            size="compact"
-          />
+          {/* 符号网格 / 加载骨架 */}
+          {isLoading ? (
+            <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-6 xl:grid-cols-8 2xl:grid-cols-10 gap-3">
+              {Array.from({ length: 24 }).map((_, i) => (
+                <div
+                  key={i}
+                  className="h-40 rounded-xl bg-muted animate-pulse"
+                />
+              ))}
+            </div>
+          ) : (
+            <SymbolGrid
+              symbols={filteredSymbols}
+              selectedSymbols={selectedSymbols}
+              onSymbolSelect={handleSymbolSelect}
+              size="compact"
+            />
+          )}
         </section>
 
         {/* 常用符号区域 */}
@@ -248,9 +281,11 @@ function HomePage() {
                   {t('tips.usage.title')}
                 </h4>
                 <ul className="text-sm text-blue-600 dark:text-blue-400 space-y-1">
-                  {tArray('tips.usage.items').map((item: string, index: number) => (
-                    <li key={index}>• {item}</li>
-                  ))}
+                  {tArray('tips.usage.items').map(
+                    (item: string, index: number) => (
+                      <li key={index}>• {item}</li>
+                    ),
+                  )}
                 </ul>
               </div>
             </div>
@@ -304,7 +339,9 @@ function HomePage() {
                           className="mt-1 text-xs text-muted-foreground hover:underline"
                           onClick={() => setShowAllFeatures((v) => !v)}
                         >
-                          {showAllFeatures ? t('footer.showLess') : t('footer.showMore')}
+                          {showAllFeatures
+                            ? t('footer.showLess')
+                            : t('footer.showMore')}
                         </button>
                       )}
                     </>
@@ -328,7 +365,9 @@ function HomePage() {
                           className="mt-1 text-xs text-muted-foreground hover:underline"
                           onClick={() => setShowAllTech((v) => !v)}
                         >
-                          {showAllTech ? t('footer.showLess') : t('footer.showMore')}
+                          {showAllTech
+                            ? t('footer.showLess')
+                            : t('footer.showMore')}
                         </button>
                       )}
                     </>
@@ -354,7 +393,9 @@ function HomePage() {
                           className="mt-1 text-xs text-muted-foreground hover:underline"
                           onClick={() => setShowAllSupport((v) => !v)}
                         >
-                          {showAllSupport ? t('footer.showLess') : t('footer.showMore')}
+                          {showAllSupport
+                            ? t('footer.showLess')
+                            : t('footer.showMore')}
                         </button>
                       )}
                     </>

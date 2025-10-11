@@ -51,9 +51,7 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: "/favicon.svg", type: "image/svg+xml" },
       { url: "/icon.svg", type: "image/svg+xml" },
-      { url: "/favicon.ico", type: "image/x-icon" },
     ],
   },
   themeColor: "#0EA5E9",
@@ -66,7 +64,7 @@ export const metadata: Metadata = {
       "Browse and copy Unicode symbols with multiple formats, multilingual search, favorites, and responsive UI.",
     images: [
       {
-        url: "/favicon.svg",
+        url: "/icon.svg",
         width: 512,
         height: 512,
         alt: "SymbolKit Logo",
