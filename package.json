@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "export-data": "node scripts/export-data.js",
-    "prebuild": "npm run export-data"
+    "generate:favicon": "node scripts/generate-favicon.js",
+    "prebuild": "npm run export-data && npm run generate:favicon"
   },
   "dependencies": {
     "@radix-ui/react-dialog": "^1.1.15",
@@ -24,7 +25,9 @@
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "tailwind-merge": "^3.3.1",
-    "zustand": "^5.0.8"
+    "zustand": "^5.0.8",
+    "png-to-ico": "^2.1.8",
+    "sharp": "^0.33.4"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",

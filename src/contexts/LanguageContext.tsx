@@ -32,7 +32,7 @@ export const LANGUAGE_CONFIG = {
 const TRANSLATIONS = {
   zh: {
     // 导航
-    'nav.title': 'Unicode 符号大全',
+    'nav.title': 'SymbolKit',
     'nav.language': '语言',
     'nav.backToTop': '回到顶部',
     'nav.quickNav': '快速导航',
@@ -42,7 +42,7 @@ const TRANSLATIONS = {
     'theme.light': '切换到亮色模式',
     
     // 区块标题
-    'sections.symbols.title': '符号大全',
+    'sections.symbols.title': 'SymbolKit',
     'sections.symbols.description': '浏览和搜索所有 Unicode 符号，支持多种复制格式和批量操作',
     'sections.symbols.count': '{count} 个符号',
     'sections.symbols.count_unit': '符号',
@@ -291,12 +291,13 @@ const TRANSLATIONS = {
     'faq.contact.desc': '如果您有任何问题、建议或发现符号错误，欢迎通过以下方式联系我们：',
     'faq.contact.email': '邮箱：q1020626977@163.com',
     'faq.contact.github': 'GitHub：github.com/alexyunyun/unicode-symbols',
-    'faq.contact.feedback': '问题反馈'
+    'faq.contact.site': '旋木晕晕',
+  'faq.contact.feedback': '问题反馈'
   },
   
   en: {
     // Navigation
-    'nav.title': 'Unicode Symbols Collection',
+    'nav.title': 'SymbolKit',
     'nav.language': 'Language',
     'nav.backToTop': 'Back to Top',
     'nav.quickNav': 'Quick Navigation',
@@ -306,7 +307,7 @@ const TRANSLATIONS = {
     'theme.light': 'Switch to light mode',
     
     // Section titles
-    'sections.symbols.title': 'Symbol Collection',
+    'sections.symbols.title': 'SymbolKit',
     'sections.symbols.description': 'Browse and search all Unicode symbols with multiple copy formats and batch operations',
     'sections.symbols.count': '{count} symbols',
     'sections.symbols.count_unit': 'symbols',
@@ -550,12 +551,13 @@ const TRANSLATIONS = {
     'faq.contact.desc': 'If you have any questions, suggestions, or find symbol errors, please feel free to contact us through the following methods:',
     'faq.contact.email': 'Email: q1020626977@163.com',
     'faq.contact.github': 'GitHub: github.com/alexyunyun/unicode-symbols',
+    'faq.contact.site': 'Xuanmu Yunyun',
     'faq.contact.feedback': 'Feedback'
   },
   
   ja: {
     // ナビゲーション
-    'nav.title': 'Unicode記号コレクション',
+    'nav.title': 'SymbolKit',
     'nav.language': '言語',
     'nav.backToTop': 'トップに戻る',
     'nav.quickNav': 'クイックナビゲーション',
@@ -565,7 +567,7 @@ const TRANSLATIONS = {
     'theme.light': 'ライトモードに切り替え',
     
     // セクションタイトル
-    'sections.symbols.title': '記号コレクション',
+    'sections.symbols.title': 'SymbolKit',
     'sections.symbols.description': 'すべてのUnicode記号を閲覧・検索し、複数のコピー形式とバッチ操作をサポート',
     'sections.symbols.count': '{count}個の記号',
     'sections.symbols.count_unit': '記号',
@@ -814,6 +816,7 @@ const TRANSLATIONS = {
     'faq.contact.desc': 'ご質問、ご提案、記号の誤りなどがありましたら、以下の方法でお気軽にお問い合わせください：',
     'faq.contact.email': 'メール：q1020626977@163.com',
     'faq.contact.github': 'GitHub：github.com/alexyunyun/unicode-symbols',
+    'faq.contact.site': 'Xuanmu Yunyun',
     'faq.contact.feedback': 'フィードバック'
   }
 };

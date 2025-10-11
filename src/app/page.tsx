@@ -12,6 +12,7 @@ import { SymbolGrid } from '@/components/SymbolCard';
 import ThemeToggle from '@/components/ThemeToggle';
 import { Badge } from '@/components/ui/badge';
 import UserGuide from '@/components/UserGuide';
+import LogoMark from '@/components/LogoMark';
 import { LanguageProvider, useLanguage } from '@/contexts/LanguageContext';
 import type { SymbolCategory, Symbol as SymbolType } from '@/data/symbols';
 import { useHydrationSafe } from '@/hooks/useHydrationSafe';
@@ -134,7 +135,8 @@ function HomePage() {
       <header className="border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 sticky top-0 z-50">
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
-            <div className="flex items-center space-x-4">
+            <div className="flex items-center space-x-3">
+              <LogoMark className="h-6 w-6" />
               <h1 className="text-2xl font-bold bg-gradient-to-r from-primary to-primary/60 bg-clip-text text-transparent">
                 {t('nav.title')}
               </h1>
@@ -166,7 +168,7 @@ function HomePage() {
             id="symbols"
             title={t('sections.symbols.title') as string}
             description={t('sections.symbols.description') as string}
-            icon={<Grid3X3 className="h-6 w-6" />}
+            icon={<LogoMark className="h-6 w-6" />}
             count={symbols.length}
           />
 
@@ -282,7 +284,7 @@ function HomePage() {
         {/* 底部信息 */}
         <footer className="border-t pt-8 mt-16">
           <div className="text-center text-sm text-muted-foreground space-y-4">
-            <div className="grid md:grid-cols-3 gap-4">
+            <div className="grid md:grid-cols-3 gap-4 justify-items-center">
               <div>
                 <h4 className="font-semibold mb-2">
                   {t('footer.features.title')}
@@ -360,7 +362,7 @@ function HomePage() {
                 })()}
               </div>
             </div>
-            <div className="pt-4 border-t">
+            <div className="pt-4 border-t text-center">
               <p className="mb-2">
                 {t('footer.description', { count: symbols.length })}
               </p>

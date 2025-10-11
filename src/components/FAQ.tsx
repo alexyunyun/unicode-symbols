@@ -261,7 +261,7 @@ export default function FAQ() {
                   href="mailto:q1020626977@163.com"
                   className="underline decoration-dotted"
                 >
-                  公司邮箱：q1020626977@163.com
+                  {t('faq.contact.email')}
                 </a>
                 <span className="text-muted-foreground">·</span>
                 <a
@@ -270,7 +270,7 @@ export default function FAQ() {
                   rel="noopener noreferrer"
                   className="underline decoration-dotted"
                 >
-                  GitHub 仓库
+                  {t('faq.contact.github')}
                 </a>
                 <span className="text-muted-foreground">·</span>
                 <a
@@ -279,7 +279,7 @@ export default function FAQ() {
                   rel="noopener noreferrer"
                   className="underline decoration-dotted"
                 >
-                  旋木晕晕
+                  {t('faq.contact.site')}
                 </a>
               </div>
             </div>

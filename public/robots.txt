@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 设置你站点的正式 URL（由 Next 路由生成或静态文件提供）
+Sitemap: https://example.com/sitemap.xml

@@ -3,9 +3,78 @@ import './globals.css';
 import { ToastProvider } from '@/contexts/ToastContext';
 import { ToastContainer } from '@/components/Toast';
 
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3003";
+
 export const metadata: Metadata = {
-  title: "Unicode Symbols Collection | Unicode記号コレクション | Unicode符号大全",
-  description: "A comprehensive collection of Unicode symbols with multiple copy formats. / 完全なUnicode記号のコレクション、複数のコピー形式をサポート。/ 全面的Unicode符号集合，支持多种复制格式。",
+  title: {
+    default: "SymbolKit",
+    template: "%s · SymbolKit",
+  },
+  description:
+    "快速查找与复制 Unicode 符号，支持多种复制格式与批量操作，提供多语言搜索与收藏管理。",
+  keywords: [
+    "Unicode",
+    "符号",
+    "特殊字符",
+    "复制格式",
+    "批量复制",
+    "文本美化",
+    "Text",
+    "Symbols",
+    "Copy",
+  ],
+  authors: [{ name: "SymbolKit" }],
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-snippet': -1,
+      'max-image-preview': 'large',
+      'max-video-preview': -1,
+    },
+  },
+  alternates: {
+    canonical: siteUrl,
+    languages: {
+      zh: siteUrl,
+      en: siteUrl,
+      ja: siteUrl,
+    },
+  },
+  icons: {
+    icon: [
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/favicon.ico", type: "image/x-icon" },
+    ],
+  },
+  themeColor: "#0EA5E9",
+  applicationName: "SymbolKit",
+  openGraph: {
+    type: "website",
+    url: siteUrl,
+    title: "SymbolKit",
+    description:
+      "Browse and copy Unicode symbols with multiple formats, multilingual search, favorites, and responsive UI.",
+    images: [
+      {
+        url: "/favicon.svg",
+        width: 512,
+        height: 512,
+        alt: "SymbolKit Logo",
+      },
+    ],
+    siteName: "SymbolKit",
+  },
+  twitter: {
+    card: "summary",
+    title: "SymbolKit",
+    description:
+      "快速查找与复制 Unicode 符号，支持多种复制格式与收藏管理。",
+    images: ["/icon.svg"],
+  },
 };
 
 export default function RootLayout({

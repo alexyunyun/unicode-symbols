@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- 仅保留 U：顶端短帽 + 双层 U，确保不单薄 -->
+  <!-- 顶端短帽 -->
+  <path d="M16 16h9 M39 16h9" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+  <!-- 外层 U -->
+  <path d="M18 16v22a14 14 0 0 0 28 0V16" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 内层 U（层次线） -->
+  <path d="M22 20v16a10 10 0 0 0 20 0V20" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
