@@ -1,20 +1,19 @@
 'use client';
 
-import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
-  DropdownMenuTrigger,
-  DropdownMenuSeparator,
   DropdownMenuLabel,
+  DropdownMenuSeparator,
+  DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
-import { Copy, ChevronDown } from 'lucide-react';
-import { Symbol } from '@/data/symbols';
-import { cn } from '@/lib/utils';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { useToast } from '@/contexts/ToastContext';
+import { Symbol } from '@/data/symbols';
+import { cn } from '@/lib/utils';
+import { ChevronDown, Copy } from 'lucide-react';
 
 interface CopyDropdownProps {
   symbol: Symbol;

@@ -11,6 +11,7 @@ import { useFavoritesStore } from '@/store/favoritesStore';
 import { useHydrationSafe } from '@/hooks/useHydrationSafe';
 import { Star } from 'lucide-react';
 import { memo, useCallback, useState } from 'react';
+import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip';
 import CopyDropdown from './CopyDropdown';
 
 interface SymbolCardProps {
@@ -111,10 +112,11 @@ function SymbolCard({
         />
       </Button>
 
-      <CardContent className="p-3 text-center">
+      <CardContent className="p-3 text-center flex min-h-[240px] flex-col items-center">
+        {/* 符号区域（固定高度） */}
         <div
           className={cn(
-            'symbol-display text-2xl mb-2 font-mono select-none cursor-pointer relative transition-all duration-200 hover:scale-105',
+            'symbol-display h-12 flex items-center justify-center text-2xl mb-2 font-mono select-none cursor-pointer relative transition-all duration-200 hover:scale-105',
           )}
           style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}
           title={t('copy.clickToCopy')}
@@ -122,24 +124,46 @@ function SymbolCard({
           {symbol.symbol}
         </div>
 
-        <div className="space-y-2">
-          <h3 className="font-medium text-xs text-foreground/90">
-            {isHydrated && language === 'en' && symbol.name_en
+        {/* 描述区域（增高+省略，悬浮 Tooltip 展示全文） */}
+        {(() => {
+          const fullDesc =
+            isHydrated && language === 'en' && symbol.name_en
               ? symbol.name_en
               : isHydrated && language === 'ja' && symbol.name_ja
               ? symbol.name_ja
-              : symbol.name}
-          </h3>
+              : symbol.name;
+          return (
+            <TooltipProvider>
+              <Tooltip>
+                <TooltipTrigger asChild>
+                  <h3
+                    className="font-medium text-sm leading-snug text-foreground/90 mt-1 w-full"
+                    style={{
+                      display: '-webkit-box',
+                      WebkitLineClamp: 4,
+                      WebkitBoxOrient: 'vertical',
+                      overflow: 'hidden',
+                      minHeight: '88px',
+                    }}
+                  >
+                    {fullDesc}
+                  </h3>
+                </TooltipTrigger>
+                <TooltipContent side="top" align="center">
+                  {fullDesc}
+                </TooltipContent>
+              </Tooltip>
+            </TooltipProvider>
+          );
+        })()}
 
-          <Badge
-            variant="outline"
-            className="text-xs font-mono"
-          >
-            {symbol.unicode}
-          </Badge>
+        {/* Unicode徽标（固定行高） */}
+        <Badge variant="outline" className="text-xs font-mono mt-2">
+          {symbol.unicode}
+        </Badge>
 
-          <CopyDropdown symbol={symbol} />
-        </div>
+        {/* 复制按钮（固定位置，始终在底部） */}
+        <CopyDropdown symbol={symbol} className="mt-auto w-full" />
       </CardContent>
     </Card>
   );

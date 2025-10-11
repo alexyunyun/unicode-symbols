@@ -4,13 +4,12 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { useLanguage } from '@/contexts/LanguageContext';
-import { useToast } from '@/contexts/ToastContext';
 import { Symbol } from '@/data/symbols';
 import { cn } from '@/lib/utils';
 import { useFavoritesStore } from '@/store/favoritesStore';
 import { Heart, Star, Trash2 } from 'lucide-react';
-import { memo, useCallback, useState } from 'react';
-import CopyDropdown from './CopyDropdown';
+import { memo, useCallback } from 'react';
+import SymbolCard from './SymbolCard';
 
 interface FavoriteSymbolsProps {
   className?: string;
@@ -18,8 +17,7 @@ interface FavoriteSymbolsProps {
 }
 
 function FavoriteSymbols({ className }: FavoriteSymbolsProps) {
-  const { t, language } = useLanguage();
-  const { showSuccess, showError } = useToast();
+  const { t } = useLanguage();
   const { favorites, removeFromFavorites } = useFavoritesStore();
 
   // 避免未使用变量警告（保留接口完整性）
@@ -36,16 +34,8 @@ function FavoriteSymbols({ className }: FavoriteSymbolsProps) {
   //   return favorites.some(fav => fav.id === symbolId);
   // };
 
-  // 快速复制符号
-  const handleQuickCopy = useCallback(async (symbol: Symbol) => {
-    try {
-      await navigator.clipboard.writeText(symbol.symbol);
-      showSuccess(t('copy.success') || '已复制到剪贴板');
-    } catch (err) {
-      console.error('复制失败:', err);
-      showError(t('copy.failed') || '复制失败');
-    }
-  }, [showSuccess, showError, t]);
+  // 快速复制保留（供未来扩展），当前使用可复用的 SymbolCard 统一样式
+  // 统一使用 SymbolCard 的交互，不再在此处处理快速复制
 
   return (
     <Card className={cn('w-full', className)}>
@@ -82,50 +72,12 @@ function FavoriteSymbols({ className }: FavoriteSymbolsProps) {
             <p className="text-sm">{t('favorites.emptyDesc')}</p>
           </div>
         ) : (
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-6 xl:grid-cols-8 gap-3">
+          <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-6 xl:grid-cols-8 2xl:grid-cols-10 gap-3">
             {favorites.map((symbol) => (
-              <div
+              <SymbolCard
                 key={symbol.id}
-                className="group relative cursor-pointer transition-all duration-200 hover:scale-105"
-              >
-                <Card className="border-2 hover:border-primary/50 transition-colors min-w-[90px]">
-                  <CardContent className="p-3 text-center">
-                    <div
-                      className={cn(
-                        'text-xl mb-1 font-mono select-none cursor-pointer relative transition-all duration-200 hover:scale-105',
-                      )}
-                      onClick={() => handleQuickCopy(symbol)}
-                      title={t('copy.symbol')}
-                    >
-                      {symbol.symbol}
-                    </div>
-                    <div className="text-xs text-muted-foreground truncate">
-                      {language === 'en' && symbol.name_en
-                        ? symbol.name_en
-                        : language === 'ja' && symbol.name_ja
-                        ? symbol.name_ja
-                        : symbol.name}
-                    </div>
-                    <div className="mt-1">
-                      <CopyDropdown
-                        symbol={symbol}
-                        className="w-full h-6 text-xs"
-                      />
-                    </div>
-                    <Button
-                      variant="destructive"
-                      size="sm"
-                      className="absolute -top-1 -right-1 h-5 w-5 p-0 opacity-0 group-hover:opacity-100 bg-red-500 text-white rounded-full"
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        removeFromFavorites(symbol.id);
-                      }}
-                    >
-                      ×
-                    </Button>
-                  </CardContent>
-                </Card>
-              </div>
+                symbol={symbol}
+              />
             ))}
           </div>
         )}

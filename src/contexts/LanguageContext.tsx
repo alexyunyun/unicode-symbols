@@ -200,6 +200,15 @@ const TRANSLATIONS = {
     'guide.shortcuts.advanced.theme': '切换主题',
     'guide.shortcuts.advanced.top': '回到顶部',
     'guide.shortcuts.advanced.nav': '快速导航',
+    // 快捷键组合与动作
+    'guide.shortcuts.advanced.copySelected': '复制选中符号',
+    'guide.shortcuts.advanced.selectAllCategory': '选中当前分类全部符号',
+    'guide.shortcuts.combo.ctrlF': 'Ctrl / Cmd + F',
+    'guide.shortcuts.combo.ctrlClick': 'Ctrl / Cmd + 点击',
+    'guide.shortcuts.combo.esc': 'Esc',
+    'guide.shortcuts.combo.ctrlD': 'Ctrl / Cmd + D',
+    'guide.shortcuts.combo.ctrlC': 'Ctrl / Cmd + C',
+    'guide.shortcuts.combo.ctrlA': 'Ctrl / Cmd + A',
     
     // 常见问题
     'faq.title': '常见问题解答',
@@ -413,6 +422,15 @@ const TRANSLATIONS = {
     'guide.shortcuts.advanced.theme': 'Toggle theme',
     'guide.shortcuts.advanced.top': 'Back to top',
     'guide.shortcuts.advanced.nav': 'Quick navigation',
+    // Shortcut combos and actions
+    'guide.shortcuts.advanced.copySelected': 'Copy selected symbols',
+    'guide.shortcuts.advanced.selectAllCategory': 'Select all symbols in category',
+    'guide.shortcuts.combo.ctrlF': 'Ctrl / Cmd + F',
+    'guide.shortcuts.combo.ctrlClick': 'Ctrl / Cmd + Click',
+    'guide.shortcuts.combo.esc': 'Esc',
+    'guide.shortcuts.combo.ctrlD': 'Ctrl / Cmd + D',
+    'guide.shortcuts.combo.ctrlC': 'Ctrl / Cmd + C',
+    'guide.shortcuts.combo.ctrlA': 'Ctrl / Cmd + A',
     
     // FAQ
     'faq.title': 'Frequently Asked Questions',
@@ -623,6 +641,15 @@ const TRANSLATIONS = {
     'guide.shortcuts.advanced.theme': 'テーマを切り替え',
     'guide.shortcuts.advanced.top': 'トップに戻る',
     'guide.shortcuts.advanced.nav': 'クイックナビゲーション',
+    // ショートカットの組み合わせとアクション
+    'guide.shortcuts.advanced.copySelected': '選択した記号をコピー',
+    'guide.shortcuts.advanced.selectAllCategory': 'カテゴリ内の記号をすべて選択',
+    'guide.shortcuts.combo.ctrlF': 'Ctrl / Cmd + F',
+    'guide.shortcuts.combo.ctrlClick': 'Ctrl / Cmd + クリック',
+    'guide.shortcuts.combo.esc': 'Esc',
+    'guide.shortcuts.combo.ctrlD': 'Ctrl / Cmd + D',
+    'guide.shortcuts.combo.ctrlC': 'Ctrl / Cmd + C',
+    'guide.shortcuts.combo.ctrlA': 'Ctrl / Cmd + A',
     
     // FAQ
     'faq.title': 'よくある質問',
