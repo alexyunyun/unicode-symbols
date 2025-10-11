@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import './globals.css';
 import { ToastProvider } from '@/contexts/ToastContext';
 import { ToastContainer } from '@/components/Toast';
@@ -56,7 +56,6 @@ export const metadata: Metadata = {
       { url: "/icon.svg", type: "image/svg+xml" },
     ],
   },
-  themeColor: "#0EA5E9",
   applicationName: "SymbolKit",
   openGraph: {
     type: "website",
@@ -81,6 +80,10 @@ export const metadata: Metadata = {
       "快速查找与复制 Unicode 符号，支持多种复制格式与收藏管理。",
     images: ["/icon.svg"],
   },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#0EA5E9",
 };
 
 export default function RootLayout({
