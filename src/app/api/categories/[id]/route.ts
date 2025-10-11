@@ -1,12 +1,12 @@
-import { NextResponse } from 'next/server';
+import { NextRequest, NextResponse } from 'next/server';
 import { categories, symbols } from '@/data/symbols';
 
 export async function GET(
-  request: Request,
-  { params }: { params: { id: string } }
+  request: NextRequest,
+  context: { params: Promise<{ id: string }> }
 ) {
   try {
-    const categoryId = params.id;
+    const { id: categoryId } = await context.params;
     
     // 查找分类
     const category = categories.find(c => c.id === categoryId);
